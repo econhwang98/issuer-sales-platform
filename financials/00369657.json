@@ -3,9 +3,9 @@
  "corp_name": "리노공업",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-11 11:32",
+ "fetched_at": "2026-12-01 20:30",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 2430.0,
-  "ebit": 1208.0,
+  "period": "2026 3분기",
+  "revenue": 3257.0,
+  "ebit": 1602.0,
   "ebitda": null,
-  "net_income": 1063.0,
-  "total_assets": 8569.0,
+  "net_income": 1289.0,
+  "total_assets": 8620.0,
   "total_debt": 1.0,
-  "net_debt": -867.0,
-  "ebit_margin": 49.7,
+  "net_debt": -1115.0,
+  "ebit_margin": 49.2,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 10.3,
-  "current_ratio": 765.1,
-  "quick_ratio": 737.3,
+  "debt_ratio": 7.8,
+  "current_ratio": 1007.0,
+  "quick_ratio": 974.6,
   "debt_dependency": 0.0,
-  "interest_coverage": 34147.0,
-  "operating_cash_flow": 685.0,
-  "net_cash_change": -8.0
+  "interest_coverage": 24386.6,
+  "operating_cash_flow": 1424.0,
+  "net_cash_change": 286.0
  },
  "metrics": {
-  "debt_to_equity_pct": 10.3,
-  "current_ratio_pct": 765.1,
-  "quick_ratio_pct": 737.3,
+  "debt_to_equity_pct": 7.8,
+  "current_ratio_pct": 1007.0,
+  "quick_ratio_pct": 974.6,
   "debt_dependence_pct": 0.0,
-  "interest_coverage": 34147.0,
-  "operating_cash_flow": 68532599008.0,
-  "investing_cash_flow": -8527100840.0,
-  "net_cash_change": -759623766.0
+  "interest_coverage": 24386.6,
+  "operating_cash_flow": 142355834366.0,
+  "investing_cash_flow": -53010420863.0,
+  "net_cash_change": 28553287079.0
  }
 }

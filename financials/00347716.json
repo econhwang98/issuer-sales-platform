@@ -3,9 +3,9 @@
  "corp_name": "중앙첨단소재",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-06 12:12",
+ "fetched_at": "2026-12-01 20:30",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 72.0,
-  "ebit": -34.0,
+  "period": "2026 3분기",
+  "revenue": 99.0,
+  "ebit": -55.0,
   "ebitda": null,
-  "net_income": -22.0,
-  "total_assets": 1263.0,
+  "net_income": -53.0,
+  "total_assets": 1230.0,
   "total_debt": 164.0,
-  "net_debt": 34.0,
-  "ebit_margin": -46.5,
+  "net_debt": 112.0,
+  "ebit_margin": -55.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 24.0,
-  "current_ratio": 175.5,
-  "quick_ratio": 146.5,
-  "debt_dependency": 13.0,
-  "interest_coverage": -6.0,
-  "operating_cash_flow": -41.0,
-  "net_cash_change": 48.0
+  "debt_ratio": 24.7,
+  "current_ratio": 162.8,
+  "quick_ratio": 130.9,
+  "debt_dependency": 13.4,
+  "interest_coverage": -4.9,
+  "operating_cash_flow": -56.0,
+  "net_cash_change": null
  },
  "metrics": {
-  "debt_to_equity_pct": 24.0,
-  "current_ratio_pct": 175.5,
-  "quick_ratio_pct": 146.5,
-  "debt_dependence_pct": 13.0,
-  "interest_coverage": -6.0,
-  "operating_cash_flow": -4099064696.0,
-  "investing_cash_flow": 8443494689.0,
-  "net_cash_change": 4756399004.0
+  "debt_to_equity_pct": 24.7,
+  "current_ratio_pct": 162.8,
+  "quick_ratio_pct": 130.9,
+  "debt_dependence_pct": 13.4,
+  "interest_coverage": -4.9,
+  "operating_cash_flow": -5598058834.0,
+  "investing_cash_flow": 2385176684.0,
+  "net_cash_change": null
  }
 }

@@ -3,9 +3,9 @@
  "corp_name": "풍전약품",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 1분기",
+ "latest_period": "2025(12)",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-24 15:46",
+ "fetched_at": "2026-12-01 20:30",
  "annual": [
   {
    "period": "2023(12)",
@@ -71,35 +71,15 @@
    "net_cash_change": 69.0
   }
  ],
- "quarter": {
-  "period": "2026 1분기",
-  "revenue": 152.0,
-  "ebit": -15.0,
-  "ebitda": -8.0,
-  "net_income": -18.0,
-  "total_assets": 510.0,
-  "total_debt": 67.0,
-  "net_debt": 64.0,
-  "ebit_margin": -9.7,
-  "ebitda_margin": -5.2,
-  "ebitda_to_interest": null,
-  "net_debt_to_ebitda": null,
-  "debt_ratio": 48.9,
-  "current_ratio": 206.3,
-  "quick_ratio": 181.6,
-  "debt_dependency": 13.1,
-  "interest_coverage": -6.9,
-  "operating_cash_flow": -22.0,
-  "net_cash_change": -67.0
- },
+ "quarter": null,
  "metrics": {
-  "debt_to_equity_pct": 48.9,
-  "current_ratio_pct": 206.3,
-  "quick_ratio_pct": 181.6,
-  "debt_dependence_pct": 13.1,
-  "interest_coverage": -6.9,
-  "operating_cash_flow": -2193540595.0,
-  "investing_cash_flow": -5482265660.0,
-  "net_cash_change": -6730641041.0
+  "debt_to_equity_pct": 44.1,
+  "current_ratio_pct": 227.7,
+  "quick_ratio_pct": 200.8,
+  "debt_dependence_pct": 10.6,
+  "interest_coverage": -10.1,
+  "operating_cash_flow": -5303086020.0,
+  "investing_cash_flow": -3939945377.0,
+  "net_cash_change": 6911815730.0
  }
 }

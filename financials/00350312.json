@@ -3,9 +3,9 @@
  "corp_name": "HDC랩스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-24 15:46",
+ "fetched_at": "2026-12-01 20:30",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 3019.0,
-  "ebit": 129.0,
+  "period": "2026 3분기",
+  "revenue": 4443.0,
+  "ebit": 171.0,
   "ebitda": null,
-  "net_income": 137.0,
-  "total_assets": 4197.0,
-  "total_debt": 509.0,
-  "net_debt": 214.0,
-  "ebit_margin": 4.3,
+  "net_income": 162.0,
+  "total_assets": 4239.0,
+  "total_debt": 511.0,
+  "net_debt": -250.0,
+  "ebit_margin": 3.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 55.6,
-  "current_ratio": 184.9,
-  "quick_ratio": 179.9,
+  "debt_ratio": 56.0,
+  "current_ratio": 191.8,
+  "quick_ratio": 185.7,
   "debt_dependency": 12.1,
-  "interest_coverage": 11.6,
-  "operating_cash_flow": -108.0,
-  "net_cash_change": -145.0
+  "interest_coverage": 10.2,
+  "operating_cash_flow": 61.0,
+  "net_cash_change": 321.0
  },
  "metrics": {
-  "debt_to_equity_pct": 55.6,
-  "current_ratio_pct": 184.9,
-  "quick_ratio_pct": 179.9,
+  "debt_to_equity_pct": 56.0,
+  "current_ratio_pct": 191.8,
+  "quick_ratio_pct": 185.7,
   "debt_dependence_pct": 12.1,
-  "interest_coverage": 11.6,
-  "operating_cash_flow": -10761471832.0,
-  "investing_cash_flow": 7090126715.0,
-  "net_cash_change": -14465112663.0
+  "interest_coverage": 10.2,
+  "operating_cash_flow": 6097717218.0,
+  "investing_cash_flow": 37153381169.0,
+  "net_cash_change": 32144842797.0
  }
 }

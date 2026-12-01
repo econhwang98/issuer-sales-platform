@@ -3,9 +3,9 @@
  "corp_name": "한화투자증권",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-01 10:48",
+ "fetched_at": "2026-12-01 20:30",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 48940.0,
-  "ebit": 853.0,
+  "period": "2026 3분기",
+  "revenue": 65170.0,
+  "ebit": 1062.0,
   "ebitda": null,
-  "net_income": 462.0,
-  "total_assets": 216283.0,
-  "total_debt": 108669.0,
-  "net_debt": 108669.0,
-  "ebit_margin": 1.7,
+  "net_income": 577.0,
+  "total_assets": 195586.0,
+  "total_debt": 104945.0,
+  "net_debt": 104945.0,
+  "ebit_margin": 1.6,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 855.6,
+  "debt_ratio": 778.3,
   "current_ratio": null,
   "quick_ratio": null,
-  "debt_dependency": 50.2,
-  "interest_coverage": 0.5,
-  "operating_cash_flow": -291.0,
-  "net_cash_change": 1389.0
+  "debt_dependency": 53.7,
+  "interest_coverage": 0.4,
+  "operating_cash_flow": 1924.0,
+  "net_cash_change": 637.0
  },
  "metrics": {
-  "debt_to_equity_pct": 855.6,
+  "debt_to_equity_pct": 778.3,
   "current_ratio_pct": null,
   "quick_ratio_pct": null,
-  "debt_dependence_pct": 50.2,
-  "interest_coverage": 0.5,
-  "operating_cash_flow": -29100000000.0,
-  "investing_cash_flow": -718569000000.0,
-  "net_cash_change": 138872000000.0
+  "debt_dependence_pct": 53.7,
+  "interest_coverage": 0.4,
+  "operating_cash_flow": 192417000000.0,
+  "investing_cash_flow": -806583000000.0,
+  "net_cash_change": 63698000000.0
  }
 }

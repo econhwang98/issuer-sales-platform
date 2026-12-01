@@ -3,9 +3,9 @@
  "corp_name": "KB손해보험",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-24 15:46",
+ "fetched_at": "2026-12-01 20:30",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
+  "period": "2026 3분기",
   "revenue": null,
-  "ebit": 6732.0,
+  "ebit": 9426.0,
   "ebitda": null,
-  "net_income": 4827.0,
-  "total_assets": 447036.0,
-  "total_debt": 8846.0,
-  "net_debt": -6234.0,
+  "net_income": 6840.0,
+  "total_assets": 448722.0,
+  "total_debt": 8847.0,
+  "net_debt": -10068.0,
   "ebit_margin": null,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 609.1,
+  "debt_ratio": 630.6,
   "current_ratio": null,
   "quick_ratio": null,
   "debt_dependency": 2.0,
   "interest_coverage": 3.2,
-  "operating_cash_flow": 18415.0,
-  "net_cash_change": -3556.0
+  "operating_cash_flow": 20871.0,
+  "net_cash_change": 313.0
  },
  "metrics": {
-  "debt_to_equity_pct": 609.1,
+  "debt_to_equity_pct": 630.6,
   "current_ratio_pct": null,
   "quick_ratio_pct": null,
   "debt_dependence_pct": 2.0,
   "interest_coverage": 3.2,
-  "operating_cash_flow": 1841538000000.0,
-  "investing_cash_flow": -1807878000000.0,
-  "net_cash_change": -355582000000.0
+  "operating_cash_flow": 2087103000000.0,
+  "investing_cash_flow": -1643626000000.0,
+  "net_cash_change": 31308000000.0
  }
 }

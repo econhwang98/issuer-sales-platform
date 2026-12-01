@@ -3,9 +3,9 @@
  "corp_name": "메디아나",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-24 15:46",
+ "fetched_at": "2026-12-01 20:30",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 372.0,
-  "ebit": 46.0,
+  "period": "2026 3분기",
+  "revenue": 594.0,
+  "ebit": 77.0,
   "ebitda": null,
-  "net_income": 55.0,
-  "total_assets": 1562.0,
+  "net_income": 47.0,
+  "total_assets": 1564.0,
   "total_debt": 9.0,
-  "net_debt": -301.0,
-  "ebit_margin": 12.3,
+  "net_debt": -261.0,
+  "ebit_margin": 12.9,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 10.3,
-  "current_ratio": 905.7,
-  "quick_ratio": 768.0,
+  "debt_ratio": 10.9,
+  "current_ratio": 865.7,
+  "quick_ratio": 733.5,
   "debt_dependency": 0.6,
-  "interest_coverage": 3.2,
-  "operating_cash_flow": 45.0,
-  "net_cash_change": 40.0
+  "interest_coverage": 2.0,
+  "operating_cash_flow": 57.0,
+  "net_cash_change": 1.0
  },
  "metrics": {
-  "debt_to_equity_pct": 10.3,
-  "current_ratio_pct": 905.7,
-  "quick_ratio_pct": 768.0,
+  "debt_to_equity_pct": 10.9,
+  "current_ratio_pct": 865.7,
+  "quick_ratio_pct": 733.5,
   "debt_dependence_pct": 0.6,
-  "interest_coverage": 3.2,
-  "operating_cash_flow": 4532525869.0,
-  "investing_cash_flow": -1021632942.0,
-  "net_cash_change": 3998103847.0
+  "interest_coverage": 2.0,
+  "operating_cash_flow": 5689263454.0,
+  "investing_cash_flow": -4330343988.0,
+  "net_cash_change": 74065829.0
  }
 }

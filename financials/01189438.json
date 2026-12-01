@@ -3,9 +3,9 @@
  "corp_name": "HLB바이오스텝",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-01 20:30",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 295.0,
-  "ebit": -45.0,
+  "period": "2026 3분기",
+  "revenue": 441.0,
+  "ebit": -68.0,
   "ebitda": null,
-  "net_income": -56.0,
-  "total_assets": 1458.0,
-  "total_debt": 273.0,
-  "net_debt": -61.0,
-  "ebit_margin": -15.3,
+  "net_income": -69.0,
+  "total_assets": 1261.0,
+  "total_debt": 121.0,
+  "net_debt": -12.0,
+  "ebit_margin": -15.4,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 50.9,
-  "current_ratio": 127.5,
-  "quick_ratio": 122.4,
-  "debt_dependency": 18.7,
+  "debt_ratio": 33.2,
+  "current_ratio": 140.1,
+  "quick_ratio": 131.8,
+  "debt_dependency": 9.6,
   "interest_coverage": -3.7,
-  "operating_cash_flow": -91.0,
-  "net_cash_change": -78.0
+  "operating_cash_flow": -88.0,
+  "net_cash_change": -278.0
  },
  "metrics": {
-  "debt_to_equity_pct": 50.9,
-  "current_ratio_pct": 127.5,
-  "quick_ratio_pct": 122.4,
-  "debt_dependence_pct": 18.7,
+  "debt_to_equity_pct": 33.2,
+  "current_ratio_pct": 140.1,
+  "quick_ratio_pct": 131.8,
+  "debt_dependence_pct": 9.6,
   "interest_coverage": -3.7,
-  "operating_cash_flow": -9054367965.0,
-  "investing_cash_flow": 2059930200.0,
-  "net_cash_change": -7835362783.0
+  "operating_cash_flow": -8750537757.0,
+  "investing_cash_flow": 421345859.0,
+  "net_cash_change": -27830639104.0
  }
 }
