@@ -3,9 +3,9 @@
  "corp_name": "에스케이에코플랜트",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-03 03:00",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 100504.0,
-  "ebit": 14650.0,
+  "period": "2026 3분기",
+  "revenue": 159685.0,
+  "ebit": 22550.0,
   "ebitda": null,
-  "net_income": 9341.0,
-  "total_assets": 191585.0,
-  "total_debt": 44792.0,
-  "net_debt": 27245.0,
-  "ebit_margin": 14.6,
+  "net_income": 10286.0,
+  "total_assets": 195062.0,
+  "total_debt": 46861.0,
+  "net_debt": 28991.0,
+  "ebit_margin": 14.1,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 203.2,
-  "current_ratio": 103.9,
-  "quick_ratio": 71.8,
-  "debt_dependency": 23.4,
+  "debt_ratio": 226.6,
+  "current_ratio": 96.9,
+  "quick_ratio": 69.0,
+  "debt_dependency": 24.0,
   "interest_coverage": 4.7,
-  "operating_cash_flow": -2591.0,
-  "net_cash_change": -12196.0
+  "operating_cash_flow": -2666.0,
+  "net_cash_change": -10816.0
  },
  "metrics": {
-  "debt_to_equity_pct": 203.2,
-  "current_ratio_pct": 103.9,
-  "quick_ratio_pct": 71.8,
-  "debt_dependence_pct": 23.4,
+  "debt_to_equity_pct": 226.6,
+  "current_ratio_pct": 96.9,
+  "quick_ratio_pct": 69.0,
+  "debt_dependence_pct": 24.0,
   "interest_coverage": 4.7,
-  "operating_cash_flow": -259121494000.0,
-  "investing_cash_flow": -406135504000.0,
-  "net_cash_change": -1219625068000.0
+  "operating_cash_flow": -266612880000.0,
+  "investing_cash_flow": -652628080000.0,
+  "net_cash_change": -1081556767000.0
  }
 }

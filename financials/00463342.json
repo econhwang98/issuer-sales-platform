@@ -3,9 +3,9 @@
  "corp_name": "폴라리스AI파마",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-24 15:46",
+ "fetched_at": "2026-12-03 03:00",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 284.0,
+  "period": "2026 3분기",
+  "revenue": 403.0,
   "ebit": 14.0,
   "ebitda": null,
-  "net_income": 104.0,
-  "total_assets": 1967.0,
-  "total_debt": 373.0,
-  "net_debt": 27.0,
-  "ebit_margin": 4.9,
+  "net_income": 101.0,
+  "total_assets": 1940.0,
+  "total_debt": 374.0,
+  "net_debt": 48.0,
+  "ebit_margin": 3.6,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 33.0,
-  "current_ratio": 830.5,
-  "quick_ratio": 642.8,
-  "debt_dependency": 18.9,
+  "debt_ratio": 31.5,
+  "current_ratio": 178.3,
+  "quick_ratio": 134.9,
+  "debt_dependency": 19.3,
   "interest_coverage": 2.3,
   "operating_cash_flow": null,
-  "net_cash_change": 77.0
+  "net_cash_change": 66.0
  },
  "metrics": {
-  "debt_to_equity_pct": 33.0,
-  "current_ratio_pct": 830.5,
-  "quick_ratio_pct": 642.8,
-  "debt_dependence_pct": 18.9,
+  "debt_to_equity_pct": 31.5,
+  "current_ratio_pct": 178.3,
+  "quick_ratio_pct": 134.9,
+  "debt_dependence_pct": 19.3,
   "interest_coverage": 2.3,
   "operating_cash_flow": null,
   "investing_cash_flow": null,
-  "net_cash_change": 7679472819.0
+  "net_cash_change": 6561400664.0
  }
 }

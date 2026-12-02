@@ -3,9 +3,9 @@
  "corp_name": "솔브레인",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-24 15:46",
+ "fetched_at": "2026-12-03 03:00",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 5758.0,
-  "ebit": 907.0,
+  "period": "2026 3분기",
+  "revenue": 9207.0,
+  "ebit": 1413.0,
   "ebitda": null,
-  "net_income": 947.0,
-  "total_assets": 15999.0,
-  "total_debt": 184.0,
-  "net_debt": -2334.0,
-  "ebit_margin": 15.8,
+  "net_income": 1295.0,
+  "total_assets": 15763.0,
+  "total_debt": 164.0,
+  "net_debt": -2038.0,
+  "ebit_margin": 15.4,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
   "debt_ratio": 22.0,
-  "current_ratio": 389.9,
-  "quick_ratio": 294.8,
-  "debt_dependency": 1.1,
-  "interest_coverage": 4.3,
-  "operating_cash_flow": 935.0,
-  "net_cash_change": -44.0
+  "current_ratio": 373.6,
+  "quick_ratio": 278.7,
+  "debt_dependency": 1.0,
+  "interest_coverage": 4.9,
+  "operating_cash_flow": 1310.0,
+  "net_cash_change": -189.0
  },
  "metrics": {
   "debt_to_equity_pct": 22.0,
-  "current_ratio_pct": 389.9,
-  "quick_ratio_pct": 294.8,
-  "debt_dependence_pct": 1.1,
-  "interest_coverage": 4.3,
-  "operating_cash_flow": 93478370972.0,
-  "investing_cash_flow": -20123109460.0,
-  "net_cash_change": -4391757177.0
+  "current_ratio_pct": 373.6,
+  "quick_ratio_pct": 278.7,
+  "debt_dependence_pct": 1.0,
+  "interest_coverage": 4.9,
+  "operating_cash_flow": 131048427508.0,
+  "investing_cash_flow": -59003383659.0,
+  "net_cash_change": -18934440811.0
  }
 }

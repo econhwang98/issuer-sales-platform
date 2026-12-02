@@ -3,9 +3,9 @@
  "corp_name": "케이디비생명보험",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-17 13:57",
+ "fetched_at": "2026-12-03 03:00",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
+  "period": "2026 3분기",
   "revenue": null,
-  "ebit": -61.0,
-  "ebitda": 121.0,
-  "net_income": 129.0,
-  "total_assets": 161437.0,
-  "total_debt": 7776.0,
-  "net_debt": 6501.0,
+  "ebit": -907.0,
+  "ebitda": -626.0,
+  "net_income": -711.0,
+  "total_assets": 153081.0,
+  "total_debt": 7787.0,
+  "net_debt": 5672.0,
   "ebit_margin": null,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
-  "net_debt_to_ebitda": 53.8,
-  "debt_ratio": 2968.1,
+  "net_debt_to_ebitda": null,
+  "debt_ratio": 5027.6,
   "current_ratio": null,
   "quick_ratio": null,
-  "debt_dependency": 4.8,
+  "debt_dependency": 5.1,
   "interest_coverage": null,
-  "operating_cash_flow": -6333.0,
-  "net_cash_change": -5509.0
+  "operating_cash_flow": -7304.0,
+  "net_cash_change": -4669.0
  },
  "metrics": {
-  "debt_to_equity_pct": 2968.1,
+  "debt_to_equity_pct": 5027.6,
   "current_ratio_pct": null,
   "quick_ratio_pct": null,
-  "debt_dependence_pct": 4.8,
+  "debt_dependence_pct": 5.1,
   "interest_coverage": null,
-  "operating_cash_flow": -633267896009.0,
-  "investing_cash_flow": 93737708281.0,
-  "net_cash_change": -550878530284.0
+  "operating_cash_flow": -730426617970.0,
+  "investing_cash_flow": 280663345960.0,
+  "net_cash_change": -466903551424.0
  }
 }

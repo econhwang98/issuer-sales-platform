@@ -3,9 +3,9 @@
  "corp_name": "크래프톤",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-03 03:00",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 26616.0,
-  "ebit": 9725.0,
+  "period": "2026 3분기",
+  "revenue": 36330.0,
+  "ebit": 11975.0,
   "ebitda": null,
-  "net_income": 4842.0,
-  "total_assets": 97143.0,
-  "total_debt": 2452.0,
-  "net_debt": -6579.0,
-  "ebit_margin": 36.5,
+  "net_income": 4158.0,
+  "total_assets": 89702.0,
+  "total_debt": 2229.0,
+  "net_debt": -8796.0,
+  "ebit_margin": 33.0,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 32.2,
-  "current_ratio": 325.8,
-  "quick_ratio": 325.8,
+  "debt_ratio": 28.3,
+  "current_ratio": 353.0,
+  "quick_ratio": 353.0,
   "debt_dependency": 2.5,
-  "interest_coverage": 95.9,
-  "operating_cash_flow": 4587.0,
-  "net_cash_change": 2846.0
+  "interest_coverage": 75.4,
+  "operating_cash_flow": 6587.0,
+  "net_cash_change": 5402.0
  },
  "metrics": {
-  "debt_to_equity_pct": 32.2,
-  "current_ratio_pct": 325.8,
-  "quick_ratio_pct": 325.8,
+  "debt_to_equity_pct": 28.3,
+  "current_ratio_pct": 353.0,
+  "quick_ratio_pct": 353.0,
   "debt_dependence_pct": 2.5,
-  "interest_coverage": 95.9,
-  "operating_cash_flow": 458676015045.0,
-  "investing_cash_flow": 293639089898.0,
-  "net_cash_change": 284614776118.0
+  "interest_coverage": 75.4,
+  "operating_cash_flow": 658737753009.0,
+  "investing_cash_flow": 474347608265.0,
+  "net_cash_change": 540154839190.0
  }
 }
