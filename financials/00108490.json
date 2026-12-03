@@ -3,9 +3,9 @@
  "corp_name": "엔피케이",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-25 14:14",
+ "fetched_at": "2026-12-04 06:59",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 471.0,
-  "ebit": 8.0,
+  "period": "2026 3분기",
+  "revenue": 698.0,
+  "ebit": 14.0,
   "ebitda": null,
-  "net_income": 3.0,
-  "total_assets": 741.0,
-  "total_debt": 70.0,
+  "net_income": 13.0,
+  "total_assets": 691.0,
+  "total_debt": 59.0,
   "net_debt": -105.0,
-  "ebit_margin": 1.6,
+  "ebit_margin": 1.9,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 53.8,
-  "current_ratio": 222.3,
-  "quick_ratio": 177.7,
-  "debt_dependency": 9.5,
-  "interest_coverage": 9.2,
-  "operating_cash_flow": 32.0,
-  "net_cash_change": 41.0
+  "debt_ratio": 50.8,
+  "current_ratio": 254.2,
+  "quick_ratio": 202.1,
+  "debt_dependency": 8.5,
+  "interest_coverage": 5.4,
+  "operating_cash_flow": 45.0,
+  "net_cash_change": 30.0
  },
  "metrics": {
-  "debt_to_equity_pct": 53.8,
-  "current_ratio_pct": 222.3,
-  "quick_ratio_pct": 177.7,
-  "debt_dependence_pct": 9.5,
-  "interest_coverage": 9.2,
-  "operating_cash_flow": 3166574739.0,
-  "investing_cash_flow": 735472461.0,
-  "net_cash_change": 4123258671.0
+  "debt_to_equity_pct": 50.8,
+  "current_ratio_pct": 254.2,
+  "quick_ratio_pct": 202.1,
+  "debt_dependence_pct": 8.5,
+  "interest_coverage": 5.4,
+  "operating_cash_flow": 4505648575.0,
+  "investing_cash_flow": 278706616.0,
+  "net_cash_change": 2952023351.0
  }
 }

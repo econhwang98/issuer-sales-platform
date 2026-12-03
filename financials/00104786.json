@@ -3,9 +3,9 @@
  "corp_name": "미래아이앤지",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2022(12)",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-04 06:59",
  "annual": [
   {
    "period": "2021(12)",
@@ -50,15 +50,35 @@
    "net_cash_change": null
   }
  ],
- "quarter": null,
+ "quarter": {
+  "period": "2026 3분기",
+  "revenue": 251.0,
+  "ebit": 5.0,
+  "ebitda": null,
+  "net_income": 164.0,
+  "total_assets": 1545.0,
+  "total_debt": 155.0,
+  "net_debt": -120.0,
+  "ebit_margin": 1.9,
+  "ebitda_margin": null,
+  "ebitda_to_interest": null,
+  "net_debt_to_ebitda": null,
+  "debt_ratio": 24.2,
+  "current_ratio": 508.3,
+  "quick_ratio": 478.2,
+  "debt_dependency": 10.0,
+  "interest_coverage": 0.2,
+  "operating_cash_flow": -33.0,
+  "net_cash_change": null
+ },
  "metrics": {
-  "debt_to_equity_pct": 40.4,
-  "current_ratio_pct": 670.7,
-  "quick_ratio_pct": 669.1,
-  "debt_dependence_pct": 23.6,
-  "interest_coverage": 1.2,
-  "operating_cash_flow": 5712595778.0,
-  "investing_cash_flow": -15136069422.0,
+  "debt_to_equity_pct": 24.2,
+  "current_ratio_pct": 508.3,
+  "quick_ratio_pct": 478.2,
+  "debt_dependence_pct": 10.0,
+  "interest_coverage": 0.2,
+  "operating_cash_flow": -3345658627.0,
+  "investing_cash_flow": 24849936207.0,
   "net_cash_change": null
  }
 }

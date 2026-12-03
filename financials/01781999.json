@@ -3,9 +3,9 @@
  "corp_name": "에임드바이오",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-04 06:59",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 287.0,
-  "ebit": 46.0,
+  "period": "2026 3분기",
+  "revenue": 300.0,
+  "ebit": -21.0,
   "ebitda": null,
-  "net_income": 89.0,
-  "total_assets": 2120.0,
-  "total_debt": 16.0,
-  "net_debt": -286.0,
-  "ebit_margin": 15.9,
+  "net_income": -7.0,
+  "total_assets": 2040.0,
+  "total_debt": 14.0,
+  "net_debt": -171.0,
+  "ebit_margin": -7.1,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 3.7,
-  "current_ratio": 1733.0,
-  "quick_ratio": 1733.0,
+  "debt_ratio": 2.5,
+  "current_ratio": 2343.6,
+  "quick_ratio": 2343.6,
   "debt_dependency": 0.7,
-  "interest_coverage": 2.7,
-  "operating_cash_flow": -49.0,
-  "net_cash_change": -762.0
+  "interest_coverage": -0.5,
+  "operating_cash_flow": 57.0,
+  "net_cash_change": -879.0
  },
  "metrics": {
-  "debt_to_equity_pct": 3.7,
-  "current_ratio_pct": 1733.0,
-  "quick_ratio_pct": 1733.0,
+  "debt_to_equity_pct": 2.5,
+  "current_ratio_pct": 2343.6,
+  "quick_ratio_pct": 2343.6,
   "debt_dependence_pct": 0.7,
-  "interest_coverage": 2.7,
-  "operating_cash_flow": -4909504643.0,
-  "investing_cash_flow": -73027934282.0,
-  "net_cash_change": -76234070457.0
+  "interest_coverage": -0.5,
+  "operating_cash_flow": 5709241485.0,
+  "investing_cash_flow": -96694778971.0,
+  "net_cash_change": -87924383767.0
  }
 }

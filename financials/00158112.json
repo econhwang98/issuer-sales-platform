@@ -3,9 +3,9 @@
  "corp_name": "한국수출포장공업",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-04 06:59",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 1463.0,
-  "ebit": -169.0,
+  "period": "2026 3분기",
+  "revenue": 2247.0,
+  "ebit": -258.0,
   "ebitda": null,
-  "net_income": -44.0,
-  "total_assets": 3506.0,
+  "net_income": -113.0,
+  "total_assets": 3336.0,
   "total_debt": 4.0,
-  "net_debt": -225.0,
+  "net_debt": -209.0,
   "ebit_margin": -11.5,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 30.4,
-  "current_ratio": 212.5,
-  "quick_ratio": 185.6,
+  "debt_ratio": 27.2,
+  "current_ratio": 182.0,
+  "quick_ratio": 154.1,
   "debt_dependency": 0.1,
-  "interest_coverage": -158.2,
-  "operating_cash_flow": -10.0,
-  "net_cash_change": 71.0
+  "interest_coverage": -191.7,
+  "operating_cash_flow": -153.0,
+  "net_cash_change": 54.0
  },
  "metrics": {
-  "debt_to_equity_pct": 30.4,
-  "current_ratio_pct": 212.5,
-  "quick_ratio_pct": 185.6,
+  "debt_to_equity_pct": 27.2,
+  "current_ratio_pct": 182.0,
+  "quick_ratio_pct": 154.1,
   "debt_dependence_pct": 0.1,
-  "interest_coverage": -158.2,
-  "operating_cash_flow": -963810865.0,
-  "investing_cash_flow": 16520988284.0,
-  "net_cash_change": 7093700342.0
+  "interest_coverage": -191.7,
+  "operating_cash_flow": -15329187547.0,
+  "investing_cash_flow": 29275841589.0,
+  "net_cash_change": 5439447682.0
  }
 }

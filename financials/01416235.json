@@ -3,9 +3,9 @@
  "corp_name": "고스트스튜디오",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-04 06:59",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,7 +114,7 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
+  "period": "2026 3분기",
   "revenue": 0.0,
   "ebit": 0.0,
   "ebitda": null,
@@ -122,26 +122,26 @@
   "total_assets": 1.0,
   "total_debt": 0.0,
   "net_debt": -0.0,
-  "ebit_margin": 21.4,
+  "ebit_margin": 19.9,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 8.9,
-  "current_ratio": 1034.7,
-  "quick_ratio": 1022.9,
-  "debt_dependency": 3.1,
-  "interest_coverage": 11.8,
+  "debt_ratio": 15.9,
+  "current_ratio": 505.9,
+  "quick_ratio": 498.6,
+  "debt_dependency": 2.9,
+  "interest_coverage": 16.6,
   "operating_cash_flow": 0.0,
   "net_cash_change": null
  },
  "metrics": {
-  "debt_to_equity_pct": 8.9,
-  "current_ratio_pct": 1034.7,
-  "quick_ratio_pct": 1022.9,
-  "debt_dependence_pct": 3.1,
-  "interest_coverage": 11.8,
-  "operating_cash_flow": 6268272.0,
-  "investing_cash_flow": -105555.0,
+  "debt_to_equity_pct": 15.9,
+  "current_ratio_pct": 505.9,
+  "quick_ratio_pct": 498.6,
+  "debt_dependence_pct": 2.9,
+  "interest_coverage": 16.6,
+  "operating_cash_flow": 11073772.0,
+  "investing_cash_flow": -976060.0,
   "net_cash_change": -7721960.0
  }
 }

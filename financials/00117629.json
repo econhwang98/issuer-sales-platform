@@ -3,9 +3,9 @@
  "corp_name": "KBI동양철관",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-25 14:14",
+ "fetched_at": "2026-12-04 06:59",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 1273.0,
-  "ebit": 41.0,
+  "period": "2026 3분기",
+  "revenue": 2084.0,
+  "ebit": 8.0,
   "ebitda": null,
-  "net_income": -6.0,
-  "total_assets": 2474.0,
-  "total_debt": 605.0,
-  "net_debt": 414.0,
-  "ebit_margin": 3.2,
+  "net_income": 65.0,
+  "total_assets": 2612.0,
+  "total_debt": 622.0,
+  "net_debt": 488.0,
+  "ebit_margin": 0.4,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 75.2,
-  "current_ratio": 171.1,
-  "quick_ratio": 79.6,
-  "debt_dependency": 24.5,
-  "interest_coverage": 0.5,
+  "debt_ratio": 77.3,
+  "current_ratio": 172.8,
+  "quick_ratio": 88.1,
+  "debt_dependency": 23.8,
+  "interest_coverage": 0.1,
   "operating_cash_flow": null,
-  "net_cash_change": -36.0
+  "net_cash_change": -93.0
  },
  "metrics": {
-  "debt_to_equity_pct": 75.2,
-  "current_ratio_pct": 171.1,
-  "quick_ratio_pct": 79.6,
-  "debt_dependence_pct": 24.5,
-  "interest_coverage": 0.5,
+  "debt_to_equity_pct": 77.3,
+  "current_ratio_pct": 172.8,
+  "quick_ratio_pct": 88.1,
+  "debt_dependence_pct": 23.8,
+  "interest_coverage": 0.1,
   "operating_cash_flow": -31594037080.0,
   "investing_cash_flow": -10355951257.0,
-  "net_cash_change": -3626008302.0
+  "net_cash_change": -9324834665.0
  }
 }

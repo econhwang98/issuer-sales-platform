@@ -3,9 +3,9 @@
  "corp_name": "크레버스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-25 14:14",
+ "fetched_at": "2026-12-04 06:59",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 1139.0,
-  "ebit": 50.0,
+  "period": "2026 3분기",
+  "revenue": 1708.0,
+  "ebit": 74.0,
   "ebitda": null,
-  "net_income": 45.0,
-  "total_assets": 1869.0,
+  "net_income": 47.0,
+  "total_assets": 1821.0,
   "total_debt": 422.0,
-  "net_debt": 266.0,
-  "ebit_margin": 4.4,
+  "net_debt": 287.0,
+  "ebit_margin": 4.3,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 267.6,
-  "current_ratio": 52.7,
-  "quick_ratio": 51.5,
-  "debt_dependency": 22.6,
-  "interest_coverage": 2.7,
-  "operating_cash_flow": 129.0,
-  "net_cash_change": null
+  "debt_ratio": 291.7,
+  "current_ratio": 60.4,
+  "quick_ratio": 59.1,
+  "debt_dependency": 23.1,
+  "interest_coverage": 2.5,
+  "operating_cash_flow": 223.0,
+  "net_cash_change": -59.0
  },
  "metrics": {
-  "debt_to_equity_pct": 267.6,
-  "current_ratio_pct": 52.7,
-  "quick_ratio_pct": 51.5,
-  "debt_dependence_pct": 22.6,
-  "interest_coverage": 2.7,
-  "operating_cash_flow": 12897643065.0,
-  "investing_cash_flow": -2362840674.0,
-  "net_cash_change": 8217751065.0
+  "debt_to_equity_pct": 291.7,
+  "current_ratio_pct": 60.4,
+  "quick_ratio_pct": 59.1,
+  "debt_dependence_pct": 23.1,
+  "interest_coverage": 2.5,
+  "operating_cash_flow": 22293369916.0,
+  "investing_cash_flow": -4228520769.0,
+  "net_cash_change": -5942844988.0
  }
 }

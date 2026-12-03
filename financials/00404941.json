@@ -3,9 +3,9 @@
  "corp_name": "한텍",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-04 06:59",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 934.0,
-  "ebit": 182.0,
+  "period": "2026 3분기",
+  "revenue": 1306.0,
+  "ebit": 220.0,
   "ebitda": null,
-  "net_income": 170.0,
-  "total_assets": 2382.0,
+  "net_income": 139.0,
+  "total_assets": 2226.0,
   "total_debt": 1.0,
-  "net_debt": -434.0,
-  "ebit_margin": 19.5,
+  "net_debt": -584.0,
+  "ebit_margin": 16.9,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 36.2,
-  "current_ratio": 226.8,
-  "quick_ratio": 226.0,
+  "debt_ratio": 29.6,
+  "current_ratio": 255.1,
+  "quick_ratio": 255.1,
   "debt_dependency": 0.0,
-  "interest_coverage": 50.8,
-  "operating_cash_flow": 111.0,
-  "net_cash_change": -49.0
+  "interest_coverage": 129.7,
+  "operating_cash_flow": 150.0,
+  "net_cash_change": 112.0
  },
  "metrics": {
-  "debt_to_equity_pct": 36.2,
-  "current_ratio_pct": 226.8,
-  "quick_ratio_pct": 226.0,
+  "debt_to_equity_pct": 29.6,
+  "current_ratio_pct": 255.1,
+  "quick_ratio_pct": 255.1,
   "debt_dependence_pct": 0.0,
-  "interest_coverage": 50.8,
-  "operating_cash_flow": 11115836955.0,
-  "investing_cash_flow": 1811143787.0,
-  "net_cash_change": -4872222204.0
+  "interest_coverage": 129.7,
+  "operating_cash_flow": 15039733752.0,
+  "investing_cash_flow": 14018499177.0,
+  "net_cash_change": 11241538224.0
  }
 }
