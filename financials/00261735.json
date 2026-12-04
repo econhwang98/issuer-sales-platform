@@ -3,9 +3,9 @@
  "corp_name": "위노바",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 1분기",
+ "latest_period": "2025(12)",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-27 13:48",
+ "fetched_at": "2026-12-04 20:26",
  "annual": [
   {
    "period": "2021(12)",
@@ -113,35 +113,15 @@
    "net_cash_change": 1.0
   }
  ],
- "quarter": {
-  "period": "2026 1분기",
-  "revenue": 19.0,
-  "ebit": -3.0,
-  "ebitda": null,
-  "net_income": -3.0,
-  "total_assets": 89.0,
-  "total_debt": 0.0,
-  "net_debt": 0.0,
-  "ebit_margin": -14.8,
-  "ebitda_margin": null,
-  "ebitda_to_interest": null,
-  "net_debt_to_ebitda": null,
-  "debt_ratio": -799.5,
-  "current_ratio": 19.4,
-  "quick_ratio": 11.9,
-  "debt_dependency": 0.3,
-  "interest_coverage": -93.8,
-  "operating_cash_flow": -1.0,
-  "net_cash_change": -0.0
- },
+ "quarter": null,
  "metrics": {
-  "debt_to_equity_pct": -799.5,
-  "current_ratio_pct": 19.4,
-  "quick_ratio_pct": 11.9,
-  "debt_dependence_pct": 0.3,
-  "interest_coverage": -93.8,
-  "operating_cash_flow": -100812101.0,
-  "investing_cash_flow": -391160000.0,
-  "net_cash_change": -47003891.0
+  "debt_to_equity_pct": -604.5,
+  "current_ratio_pct": 15.6,
+  "quick_ratio_pct": 8.6,
+  "debt_dependence_pct": 0.4,
+  "interest_coverage": -3.1,
+  "operating_cash_flow": -766681489.0,
+  "investing_cash_flow": 465515455.0,
+  "net_cash_change": 50097696.0
  }
 }

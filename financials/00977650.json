@@ -3,9 +3,9 @@
  "corp_name": "엔케이젠바이오텍코리아",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-27 13:48",
+ "fetched_at": "2026-12-04 20:26",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 37.0,
+  "period": "2026 3분기",
+  "revenue": 60.0,
   "ebit": -10.0,
   "ebitda": null,
-  "net_income": -8.0,
-  "total_assets": 127.0,
-  "total_debt": 46.0,
-  "net_debt": 41.0,
-  "ebit_margin": -27.5,
+  "net_income": -11.0,
+  "total_assets": 116.0,
+  "total_debt": 45.0,
+  "net_debt": 42.0,
+  "ebit_margin": -16.1,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 92.6,
-  "current_ratio": 185.3,
-  "quick_ratio": 158.7,
-  "debt_dependency": 36.2,
-  "interest_coverage": -1.3,
-  "operating_cash_flow": -9.0,
-  "net_cash_change": -5.0
+  "debt_ratio": 107.3,
+  "current_ratio": 187.1,
+  "quick_ratio": 163.6,
+  "debt_dependency": 38.9,
+  "interest_coverage": -1.0,
+  "operating_cash_flow": -10.0,
+  "net_cash_change": -7.0
  },
  "metrics": {
-  "debt_to_equity_pct": 92.6,
-  "current_ratio_pct": 185.3,
-  "quick_ratio_pct": 158.7,
-  "debt_dependence_pct": 36.2,
-  "interest_coverage": -1.3,
-  "operating_cash_flow": -920464548.0,
-  "investing_cash_flow": 1023228670.0,
-  "net_cash_change": -476316529.0
+  "debt_to_equity_pct": 107.3,
+  "current_ratio_pct": 187.1,
+  "quick_ratio_pct": 163.6,
+  "debt_dependence_pct": 38.9,
+  "interest_coverage": -1.0,
+  "operating_cash_flow": -1000749859.0,
+  "investing_cash_flow": 1109523175.0,
+  "net_cash_change": -668118785.0
  }
 }

@@ -3,9 +3,9 @@
  "corp_name": "금양",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 1분기",
+ "latest_period": "2025(12)",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-04 20:26",
  "annual": [
   {
    "period": "2021(12)",
@@ -113,35 +113,15 @@
    "net_cash_change": -137.0
   }
  ],
- "quarter": {
-  "period": "2026 1분기",
-  "revenue": 174.0,
-  "ebit": -79.0,
-  "ebitda": null,
-  "net_income": -194.0,
-  "total_assets": 12218.0,
-  "total_debt": 3179.0,
-  "net_debt": 3086.0,
-  "ebit_margin": -45.7,
-  "ebitda_margin": null,
-  "ebitda_to_interest": null,
-  "net_debt_to_ebitda": null,
-  "debt_ratio": 173.0,
-  "current_ratio": 11.9,
-  "quick_ratio": 9.6,
-  "debt_dependency": 26.0,
-  "interest_coverage": -0.6,
-  "operating_cash_flow": -29.0,
-  "net_cash_change": 29.0
- },
+ "quarter": null,
  "metrics": {
-  "debt_to_equity_pct": 173.0,
-  "current_ratio_pct": 11.9,
-  "quick_ratio_pct": 9.6,
-  "debt_dependence_pct": 26.0,
-  "interest_coverage": -0.6,
-  "operating_cash_flow": -2940687184.0,
-  "investing_cash_flow": -392788462.0,
-  "net_cash_change": 2931729009.0
+  "debt_to_equity_pct": 165.3,
+  "current_ratio_pct": 12.0,
+  "quick_ratio_pct": 9.0,
+  "debt_dependence_pct": 25.8,
+  "interest_coverage": -4.8,
+  "operating_cash_flow": -43201410312.0,
+  "investing_cash_flow": -13996417081.0,
+  "net_cash_change": -13669083231.0
  }
 }

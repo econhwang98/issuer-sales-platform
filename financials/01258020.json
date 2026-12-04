@@ -3,9 +3,9 @@
  "corp_name": "에스바이오메딕스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-27 13:48",
+ "fetched_at": "2026-12-04 20:26",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 92.0,
-  "ebit": -67.0,
+  "period": "2026 3분기",
+  "revenue": 129.0,
+  "ebit": -95.0,
   "ebitda": null,
   "net_income": null,
-  "total_assets": 760.0,
-  "total_debt": 15.0,
-  "net_debt": -383.0,
-  "ebit_margin": -72.5,
+  "total_assets": 737.0,
+  "total_debt": 179.0,
+  "net_debt": 107.0,
+  "ebit_margin": -73.6,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 92.3,
-  "current_ratio": 655.7,
-  "quick_ratio": 629.0,
-  "debt_dependency": 1.9,
-  "interest_coverage": -2.3,
-  "operating_cash_flow": -55.0,
-  "net_cash_change": 336.0
+  "debt_ratio": 97.3,
+  "current_ratio": 391.6,
+  "quick_ratio": 369.9,
+  "debt_dependency": 24.3,
+  "interest_coverage": -2.8,
+  "operating_cash_flow": -83.0,
+  "net_cash_change": 12.0
  },
  "metrics": {
-  "debt_to_equity_pct": 92.3,
-  "current_ratio_pct": 655.7,
-  "quick_ratio_pct": 629.0,
-  "debt_dependence_pct": 1.9,
-  "interest_coverage": -2.3,
-  "operating_cash_flow": -5521994122.0,
-  "investing_cash_flow": 406898277.0,
-  "net_cash_change": 33598253952.0
+  "debt_to_equity_pct": 97.3,
+  "current_ratio_pct": 391.6,
+  "quick_ratio_pct": 369.9,
+  "debt_dependence_pct": 24.3,
+  "interest_coverage": -2.8,
+  "operating_cash_flow": -8298227175.0,
+  "investing_cash_flow": -29680386540.0,
+  "net_cash_change": 1209601734.0
  }
 }

@@ -1,11 +1,11 @@
 {
  "corp_code": "01075126",
- "corp_name": "사토시홀딩스",
+ "corp_name": "한국첨단솔루션",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-01 10:53",
+ "fetched_at": "2026-12-04 20:26",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 81.0,
-  "ebit": -26.0,
+  "period": "2026 3분기",
+  "revenue": 105.0,
+  "ebit": -36.0,
   "ebitda": null,
-  "net_income": -94.0,
-  "total_assets": 487.0,
-  "total_debt": 271.0,
-  "net_debt": 172.0,
-  "ebit_margin": -32.2,
+  "net_income": -148.0,
+  "total_assets": 259.0,
+  "total_debt": 32.0,
+  "net_debt": -5.0,
+  "ebit_margin": -34.3,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 1063.7,
-  "current_ratio": 43.9,
-  "quick_ratio": 37.8,
-  "debt_dependency": 55.7,
-  "interest_coverage": -0.7,
-  "operating_cash_flow": -43.0,
-  "net_cash_change": -15.0
+  "debt_ratio": 40.9,
+  "current_ratio": 160.4,
+  "quick_ratio": 122.9,
+  "debt_dependency": 12.4,
+  "interest_coverage": -0.3,
+  "operating_cash_flow": -36.0,
+  "net_cash_change": -77.0
  },
  "metrics": {
-  "debt_to_equity_pct": 1063.7,
-  "current_ratio_pct": 43.9,
-  "quick_ratio_pct": 37.8,
-  "debt_dependence_pct": 55.7,
-  "interest_coverage": -0.7,
-  "operating_cash_flow": -4296638143.0,
-  "investing_cash_flow": 1916902414.0,
-  "net_cash_change": -1513850471.0
+  "debt_to_equity_pct": 40.9,
+  "current_ratio_pct": 160.4,
+  "quick_ratio_pct": 122.9,
+  "debt_dependence_pct": 12.4,
+  "interest_coverage": -0.3,
+  "operating_cash_flow": -3560988702.0,
+  "investing_cash_flow": 2272745432.0,
+  "net_cash_change": -7736961545.0
  }
 }

@@ -3,9 +3,9 @@
  "corp_name": "KB금융",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-06 12:12",
+ "fetched_at": "2026-12-04 20:26",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
+  "period": "2026 3분기",
   "revenue": null,
-  "ebit": 54401.0,
-  "ebitda": 58726.0,
-  "net_income": 39270.0,
-  "total_assets": 8668892.0,
-  "total_debt": 1583705.0,
-  "net_debt": 1583705.0,
+  "ebit": 78074.0,
+  "ebitda": 84662.0,
+  "net_income": 56916.0,
+  "total_assets": 8514404.0,
+  "total_debt": 1523159.0,
+  "net_debt": 1523159.0,
   "ebit_margin": null,
   "ebitda_margin": null,
   "ebitda_to_interest": 0.7,
-  "net_debt_to_ebitda": 27.0,
-  "debt_ratio": 1282.6,
+  "net_debt_to_ebitda": 18.0,
+  "debt_ratio": 1262.4,
   "current_ratio": null,
   "quick_ratio": null,
-  "debt_dependency": 18.3,
-  "interest_coverage": 0.7,
-  "operating_cash_flow": 59962.0,
-  "net_cash_change": 64833.0
+  "debt_dependency": 17.9,
+  "interest_coverage": 0.6,
+  "operating_cash_flow": 193283.0,
+  "net_cash_change": 125213.0
  },
  "metrics": {
-  "debt_to_equity_pct": 1282.6,
+  "debt_to_equity_pct": 1262.4,
   "current_ratio_pct": null,
   "quick_ratio_pct": null,
-  "debt_dependence_pct": 18.3,
-  "interest_coverage": 0.7,
-  "operating_cash_flow": 5996249000000.0,
-  "investing_cash_flow": -4349691000000.0,
-  "net_cash_change": 6483254000000.0
+  "debt_dependence_pct": 17.9,
+  "interest_coverage": 0.6,
+  "operating_cash_flow": 19328306000000.0,
+  "investing_cash_flow": -7610565000000.0,
+  "net_cash_change": 12521338000000.0
  }
 }

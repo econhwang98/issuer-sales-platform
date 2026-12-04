@@ -3,9 +3,9 @@
  "corp_name": "아이텍",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-04 20:26",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 264.0,
-  "ebit": 8.0,
+  "period": "2026 3분기",
+  "revenue": 419.0,
+  "ebit": 19.0,
   "ebitda": null,
-  "net_income": -57.0,
-  "total_assets": 2633.0,
-  "total_debt": 348.0,
-  "net_debt": -910.0,
-  "ebit_margin": 3.0,
+  "net_income": -108.0,
+  "total_assets": 2447.0,
+  "total_debt": 232.0,
+  "net_debt": -909.0,
+  "ebit_margin": 4.5,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 36.6,
-  "current_ratio": 303.8,
-  "quick_ratio": 302.6,
-  "debt_dependency": 13.2,
+  "debt_ratio": 30.3,
+  "current_ratio": 347.7,
+  "quick_ratio": 346.3,
+  "debt_dependency": 9.5,
   "interest_coverage": 0.1,
-  "operating_cash_flow": 84.0,
-  "net_cash_change": 285.0
+  "operating_cash_flow": 135.0,
+  "net_cash_change": 167.0
  },
  "metrics": {
-  "debt_to_equity_pct": 36.6,
-  "current_ratio_pct": 303.8,
-  "quick_ratio_pct": 302.6,
-  "debt_dependence_pct": 13.2,
+  "debt_to_equity_pct": 30.3,
+  "current_ratio_pct": 347.7,
+  "quick_ratio_pct": 346.3,
+  "debt_dependence_pct": 9.5,
   "interest_coverage": 0.1,
-  "operating_cash_flow": 8436813609.0,
-  "investing_cash_flow": -30095262897.0,
-  "net_cash_change": 28479691872.0
+  "operating_cash_flow": 13473235417.0,
+  "investing_cash_flow": -27550560443.0,
+  "net_cash_change": 16741545770.0
  }
 }
