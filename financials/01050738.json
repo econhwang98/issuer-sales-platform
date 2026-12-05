@@ -3,9 +3,9 @@
  "corp_name": "솔트룩스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 205.0,
-  "ebit": -84.0,
+  "period": "2026 3분기",
+  "revenue": 376.0,
+  "ebit": -83.0,
   "ebitda": null,
   "net_income": -84.0,
-  "total_assets": 1093.0,
+  "total_assets": 1119.0,
   "total_debt": 110.0,
-  "net_debt": -159.0,
-  "ebit_margin": -41.0,
+  "net_debt": -168.0,
+  "ebit_margin": -22.1,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 61.9,
-  "current_ratio": 156.3,
-  "quick_ratio": 156.3,
-  "debt_dependency": 10.0,
-  "interest_coverage": -7.7,
-  "operating_cash_flow": -51.0,
-  "net_cash_change": -50.0
+  "debt_ratio": 58.7,
+  "current_ratio": 166.0,
+  "quick_ratio": 159.8,
+  "debt_dependency": 9.8,
+  "interest_coverage": -4.9,
+  "operating_cash_flow": -82.0,
+  "net_cash_change": -39.0
  },
  "metrics": {
-  "debt_to_equity_pct": 61.9,
-  "current_ratio_pct": 156.3,
-  "quick_ratio_pct": 156.3,
-  "debt_dependence_pct": 10.0,
-  "interest_coverage": -7.7,
-  "operating_cash_flow": -5073515062.0,
-  "investing_cash_flow": -6846903983.0,
-  "net_cash_change": -4980025639.0
+  "debt_to_equity_pct": 58.7,
+  "current_ratio_pct": 166.0,
+  "quick_ratio_pct": 159.8,
+  "debt_dependence_pct": 9.8,
+  "interest_coverage": -4.9,
+  "operating_cash_flow": -8168031735.0,
+  "investing_cash_flow": -5186904416.0,
+  "net_cash_change": -3942972441.0
  }
 }

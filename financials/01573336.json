@@ -3,9 +3,9 @@
  "corp_name": "토모큐브",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-18 13:01",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 77.0,
-  "ebit": -25.0,
+  "period": "2026 3분기",
+  "revenue": 100.0,
+  "ebit": -43.0,
   "ebitda": null,
-  "net_income": -16.0,
-  "total_assets": 414.0,
+  "net_income": -44.0,
+  "total_assets": 395.0,
   "total_debt": null,
   "net_debt": null,
-  "ebit_margin": -31.8,
+  "ebit_margin": -42.5,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 9.5,
-  "current_ratio": 1381.9,
-  "quick_ratio": 1228.6,
+  "debt_ratio": 10.6,
+  "current_ratio": 1225.4,
+  "quick_ratio": 1049.9,
   "debt_dependency": null,
-  "interest_coverage": -62.9,
-  "operating_cash_flow": -8.0,
-  "net_cash_change": 55.0
+  "interest_coverage": -75.7,
+  "operating_cash_flow": -12.0,
+  "net_cash_change": 69.0
  },
  "metrics": {
-  "debt_to_equity_pct": 9.5,
-  "current_ratio_pct": 1381.9,
-  "quick_ratio_pct": 1228.6,
+  "debt_to_equity_pct": 10.6,
+  "current_ratio_pct": 1225.4,
+  "quick_ratio_pct": 1049.9,
   "debt_dependence_pct": 0.0,
-  "interest_coverage": -62.9,
-  "operating_cash_flow": -833409297.0,
-  "investing_cash_flow": 6191976853.0,
-  "net_cash_change": 5527050062.0
+  "interest_coverage": -75.7,
+  "operating_cash_flow": -1227272288.0,
+  "investing_cash_flow": 7413932033.0,
+  "net_cash_change": 6900252932.0
  }
 }

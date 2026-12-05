@@ -3,9 +3,9 @@
  "corp_name": "HD현대마린엔진",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 2616.0,
-  "ebit": 638.0,
+  "period": "2026 3분기",
+  "revenue": 4730.0,
+  "ebit": 1241.0,
   "ebitda": null,
-  "net_income": 600.0,
-  "total_assets": 9872.0,
+  "net_income": 1065.0,
+  "total_assets": 11355.0,
   "total_debt": null,
   "net_debt": null,
-  "ebit_margin": 24.4,
+  "ebit_margin": 26.2,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 89.1,
-  "current_ratio": 156.8,
-  "quick_ratio": 115.7,
+  "debt_ratio": 79.5,
+  "current_ratio": 167.8,
+  "quick_ratio": 132.9,
   "debt_dependency": null,
-  "interest_coverage": 6.1,
+  "interest_coverage": 8.4,
   "operating_cash_flow": null,
-  "net_cash_change": null
+  "net_cash_change": 3569.0
  },
  "metrics": {
-  "debt_to_equity_pct": 89.1,
-  "current_ratio_pct": 156.8,
-  "quick_ratio_pct": 115.7,
+  "debt_to_equity_pct": 79.5,
+  "current_ratio_pct": 167.8,
+  "quick_ratio_pct": 132.9,
   "debt_dependence_pct": null,
-  "interest_coverage": 6.1,
+  "interest_coverage": 8.4,
   "operating_cash_flow": null,
   "investing_cash_flow": null,
-  "net_cash_change": 34519261697.0
+  "net_cash_change": 356888452000.0
  }
 }

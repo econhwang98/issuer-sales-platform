@@ -3,9 +3,9 @@
  "corp_name": "인벤테라",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
+  "period": "2026 3분기",
   "revenue": 0.0,
-  "ebit": -44.0,
+  "ebit": -71.0,
   "ebitda": null,
-  "net_income": -41.0,
-  "total_assets": 310.0,
+  "net_income": -66.0,
+  "total_assets": 289.0,
   "total_debt": 2.0,
-  "net_debt": -12.0,
+  "net_debt": -19.0,
   "ebit_margin": null,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 3.7,
-  "current_ratio": 6893.1,
-  "quick_ratio": 6893.1,
-  "debt_dependency": 0.7,
-  "interest_coverage": -478.0,
-  "operating_cash_flow": -40.0,
-  "net_cash_change": -18.0
+  "debt_ratio": 4.3,
+  "current_ratio": 5291.5,
+  "quick_ratio": 5291.5,
+  "debt_dependency": 0.6,
+  "interest_coverage": -245.7,
+  "operating_cash_flow": -60.0,
+  "net_cash_change": -12.0
  },
  "metrics": {
-  "debt_to_equity_pct": 3.7,
-  "current_ratio_pct": 6893.1,
-  "quick_ratio_pct": 6893.1,
-  "debt_dependence_pct": 0.7,
-  "interest_coverage": -478.0,
-  "operating_cash_flow": -3992504806.0,
-  "investing_cash_flow": -16680876738.0,
-  "net_cash_change": -1832352044.0
+  "debt_to_equity_pct": 4.3,
+  "current_ratio_pct": 5291.5,
+  "quick_ratio_pct": 5291.5,
+  "debt_dependence_pct": 0.6,
+  "interest_coverage": -245.7,
+  "operating_cash_flow": -5985562278.0,
+  "investing_cash_flow": -13967876738.0,
+  "net_cash_change": -1166382602.0
  }
 }

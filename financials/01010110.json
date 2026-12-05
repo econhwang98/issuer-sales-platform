@@ -3,9 +3,9 @@
  "corp_name": "더블유게임즈",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-28 13:32",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 4156.0,
-  "ebit": 1385.0,
+  "period": "2026 3분기",
+  "revenue": 6110.0,
+  "ebit": 2021.0,
   "ebitda": null,
-  "net_income": 1386.0,
-  "total_assets": 20706.0,
-  "total_debt": 187.0,
-  "net_debt": -7143.0,
-  "ebit_margin": 33.3,
+  "net_income": 1549.0,
+  "total_assets": 18667.0,
+  "total_debt": 167.0,
+  "net_debt": -7073.0,
+  "ebit_margin": 33.1,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 10.5,
-  "current_ratio": 1059.5,
-  "quick_ratio": 1059.5,
+  "debt_ratio": 9.9,
+  "current_ratio": 1149.8,
+  "quick_ratio": 1149.8,
   "debt_dependency": 0.9,
-  "interest_coverage": 23.5,
-  "operating_cash_flow": 1316.0,
-  "net_cash_change": 1234.0
+  "interest_coverage": 5.3,
+  "operating_cash_flow": 1712.0,
+  "net_cash_change": 1968.0
  },
  "metrics": {
-  "debt_to_equity_pct": 10.5,
-  "current_ratio_pct": 1059.5,
-  "quick_ratio_pct": 1059.5,
+  "debt_to_equity_pct": 9.9,
+  "current_ratio_pct": 1149.8,
+  "quick_ratio_pct": 1149.8,
   "debt_dependence_pct": 0.9,
-  "interest_coverage": 23.5,
-  "operating_cash_flow": 131634895233.0,
-  "investing_cash_flow": 18527399861.0,
-  "net_cash_change": 123394947824.0
+  "interest_coverage": 5.3,
+  "operating_cash_flow": 171215093026.0,
+  "investing_cash_flow": 54189924458.0,
+  "net_cash_change": 196838157923.0
  }
 }

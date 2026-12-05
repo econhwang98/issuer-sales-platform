@@ -3,9 +3,9 @@
  "corp_name": "프레스티지바이오파마",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 1분기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,7 +114,7 @@
   }
  ],
  "quarter": {
-  "period": "2026 1분기",
+  "period": "2026 3분기",
   "revenue": 0.0,
   "ebit": -0.0,
   "ebitda": null,
@@ -122,26 +122,26 @@
   "total_assets": 5.0,
   "total_debt": 1.0,
   "net_debt": 0.0,
-  "ebit_margin": -519.7,
+  "ebit_margin": -658.2,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 49.9,
-  "current_ratio": 64.8,
-  "quick_ratio": 35.8,
-  "debt_dependency": 15.0,
-  "interest_coverage": -4.1,
+  "debt_ratio": 38.2,
+  "current_ratio": 85.1,
+  "quick_ratio": 56.7,
+  "debt_dependency": 11.2,
+  "interest_coverage": -5.2,
   "operating_cash_flow": -0.0,
   "net_cash_change": -0.0
  },
  "metrics": {
-  "debt_to_equity_pct": 49.9,
-  "current_ratio_pct": 64.8,
-  "quick_ratio_pct": 35.8,
-  "debt_dependence_pct": 15.0,
-  "interest_coverage": -4.1,
-  "operating_cash_flow": -10443527.0,
-  "investing_cash_flow": -1020723.0,
-  "net_cash_change": -8575494.0
+  "debt_to_equity_pct": 38.2,
+  "current_ratio_pct": 85.1,
+  "quick_ratio_pct": 56.7,
+  "debt_dependence_pct": 11.2,
+  "interest_coverage": -5.2,
+  "operating_cash_flow": -25741872.0,
+  "investing_cash_flow": 28134970.0,
+  "net_cash_change": -43150981.0
  }
 }

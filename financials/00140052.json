@@ -3,9 +3,9 @@
  "corp_name": "에이스침대",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 1698.0,
-  "ebit": 294.0,
+  "period": "2026 3분기",
+  "revenue": 2487.0,
+  "ebit": 393.0,
   "ebitda": null,
-  "net_income": 374.0,
-  "total_assets": 8340.0,
+  "net_income": 404.0,
+  "total_assets": 8369.0,
   "total_debt": null,
   "net_debt": null,
-  "ebit_margin": 17.3,
+  "ebit_margin": 15.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 9.4,
-  "current_ratio": 355.4,
-  "quick_ratio": 314.0,
+  "debt_ratio": 9.3,
+  "current_ratio": 342.9,
+  "quick_ratio": 297.6,
   "debt_dependency": null,
-  "interest_coverage": 24.4,
-  "operating_cash_flow": 239.0,
-  "net_cash_change": 53.0
+  "interest_coverage": 6.2,
+  "operating_cash_flow": 359.0,
+  "net_cash_change": 144.0
  },
  "metrics": {
-  "debt_to_equity_pct": 9.4,
-  "current_ratio_pct": 355.4,
-  "quick_ratio_pct": 314.0,
+  "debt_to_equity_pct": 9.3,
+  "current_ratio_pct": 342.9,
+  "quick_ratio_pct": 297.6,
   "debt_dependence_pct": null,
-  "interest_coverage": 24.4,
-  "operating_cash_flow": 23943287526.0,
-  "investing_cash_flow": 5269376548.0,
-  "net_cash_change": 5282209382.0
+  "interest_coverage": 6.2,
+  "operating_cash_flow": 35886269943.0,
+  "investing_cash_flow": 1981687546.0,
+  "net_cash_change": 14352503201.0
  }
 }

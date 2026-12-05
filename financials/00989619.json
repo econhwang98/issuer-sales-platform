@@ -3,9 +3,9 @@
  "corp_name": "알테오젠",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 1405.0,
-  "ebit": 735.0,
+  "period": "2026 3분기",
+  "revenue": 2603.0,
+  "ebit": 1524.0,
   "ebitda": null,
-  "net_income": 1013.0,
-  "total_assets": 7399.0,
-  "total_debt": 70.0,
-  "net_debt": -734.0,
-  "ebit_margin": 52.3,
+  "net_income": 1435.0,
+  "total_assets": 7513.0,
+  "total_debt": 66.0,
+  "net_debt": -416.0,
+  "ebit_margin": 58.5,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 35.2,
-  "current_ratio": 276.3,
-  "quick_ratio": 272.9,
+  "debt_ratio": 35.7,
+  "current_ratio": 276.6,
+  "quick_ratio": 270.5,
   "debt_dependency": 0.9,
-  "interest_coverage": 10.3,
-  "operating_cash_flow": 376.0,
-  "net_cash_change": null
+  "interest_coverage": 13.6,
+  "operating_cash_flow": 871.0,
+  "net_cash_change": -180.0
  },
  "metrics": {
-  "debt_to_equity_pct": 35.2,
-  "current_ratio_pct": 276.3,
-  "quick_ratio_pct": 272.9,
+  "debt_to_equity_pct": 35.7,
+  "current_ratio_pct": 276.6,
+  "quick_ratio_pct": 270.5,
   "debt_dependence_pct": 0.9,
-  "interest_coverage": 10.3,
-  "operating_cash_flow": 37550826893.0,
-  "investing_cash_flow": -5340033172.0,
-  "net_cash_change": null
+  "interest_coverage": 13.6,
+  "operating_cash_flow": 87092609022.0,
+  "investing_cash_flow": -49521547924.0,
+  "net_cash_change": -18029093933.0
  }
 }

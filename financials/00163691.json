@@ -3,9 +3,9 @@
  "corp_name": "유수홀딩스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 2281.0,
-  "ebit": 228.0,
+  "period": "2026 3분기",
+  "revenue": 3635.0,
+  "ebit": 328.0,
   "ebitda": null,
-  "net_income": 241.0,
-  "total_assets": 5091.0,
-  "total_debt": 185.0,
-  "net_debt": -1794.0,
-  "ebit_margin": 10.0,
+  "net_income": 239.0,
+  "total_assets": 4983.0,
+  "total_debt": 176.0,
+  "net_debt": -1601.0,
+  "ebit_margin": 9.0,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
   "debt_ratio": 19.9,
-  "current_ratio": 447.2,
-  "quick_ratio": 447.2,
-  "debt_dependency": 3.6,
-  "interest_coverage": 5.3,
-  "operating_cash_flow": 196.0,
-  "net_cash_change": 139.0
+  "current_ratio": 441.7,
+  "quick_ratio": 441.7,
+  "debt_dependency": 3.5,
+  "interest_coverage": 2.3,
+  "operating_cash_flow": 208.0,
+  "net_cash_change": 38.0
  },
  "metrics": {
   "debt_to_equity_pct": 19.9,
-  "current_ratio_pct": 447.2,
-  "quick_ratio_pct": 447.2,
-  "debt_dependence_pct": 3.6,
-  "interest_coverage": 5.3,
-  "operating_cash_flow": 19607261627.0,
-  "investing_cash_flow": 13791132210.0,
-  "net_cash_change": 13873777821.0
+  "current_ratio_pct": 441.7,
+  "quick_ratio_pct": 441.7,
+  "debt_dependence_pct": 3.5,
+  "interest_coverage": 2.3,
+  "operating_cash_flow": 20815200092.0,
+  "investing_cash_flow": 3547868200.0,
+  "net_cash_change": 3752923713.0
  }
 }

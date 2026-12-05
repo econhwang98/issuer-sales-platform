@@ -3,9 +3,9 @@
  "corp_name": "유라테크",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 1030.0,
-  "ebit": -7.0,
+  "period": "2026 3분기",
+  "revenue": 1520.0,
+  "ebit": -13.0,
   "ebitda": null,
-  "net_income": 30.0,
-  "total_assets": 1939.0,
+  "net_income": 37.0,
+  "total_assets": 1871.0,
   "total_debt": null,
   "net_debt": null,
-  "ebit_margin": -0.7,
+  "ebit_margin": -0.9,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 21.6,
-  "current_ratio": 493.8,
-  "quick_ratio": 367.5,
+  "debt_ratio": 20.2,
+  "current_ratio": 531.0,
+  "quick_ratio": 388.2,
   "debt_dependency": null,
-  "interest_coverage": -1.0,
-  "operating_cash_flow": 3.0,
-  "net_cash_change": -65.0
+  "interest_coverage": -0.7,
+  "operating_cash_flow": 30.0,
+  "net_cash_change": -42.0
  },
  "metrics": {
-  "debt_to_equity_pct": 21.6,
-  "current_ratio_pct": 493.8,
-  "quick_ratio_pct": 367.5,
+  "debt_to_equity_pct": 20.2,
+  "current_ratio_pct": 531.0,
+  "quick_ratio_pct": 388.2,
   "debt_dependence_pct": null,
-  "interest_coverage": -1.0,
-  "operating_cash_flow": 288866023.0,
-  "investing_cash_flow": -4547409013.0,
-  "net_cash_change": -6529478731.0
+  "interest_coverage": -0.7,
+  "operating_cash_flow": 3008070860.0,
+  "investing_cash_flow": -4843067630.0,
+  "net_cash_change": -4150985569.0
  }
 }

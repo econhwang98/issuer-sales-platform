@@ -3,9 +3,9 @@
  "corp_name": "블루산업개발",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-28 13:32",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 527.0,
+  "period": "2026 3분기",
+  "revenue": 800.0,
   "ebit": 3.0,
   "ebitda": null,
-  "net_income": -30.0,
-  "total_assets": 2124.0,
-  "total_debt": 1057.0,
-  "net_debt": 1014.0,
-  "ebit_margin": 0.5,
+  "net_income": -44.0,
+  "total_assets": 2281.0,
+  "total_debt": 1152.0,
+  "net_debt": 1070.0,
+  "ebit_margin": 0.4,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 144.0,
-  "current_ratio": 71.0,
-  "quick_ratio": 63.2,
-  "debt_dependency": 49.8,
-  "interest_coverage": 0.1,
-  "operating_cash_flow": 12.0,
-  "net_cash_change": -3.0
+  "debt_ratio": 151.4,
+  "current_ratio": 65.9,
+  "quick_ratio": 57.8,
+  "debt_dependency": 50.5,
+  "interest_coverage": 0.0,
+  "operating_cash_flow": 21.0,
+  "net_cash_change": 36.0
  },
  "metrics": {
-  "debt_to_equity_pct": 144.0,
-  "current_ratio_pct": 71.0,
-  "quick_ratio_pct": 63.2,
-  "debt_dependence_pct": 49.8,
-  "interest_coverage": 0.1,
-  "operating_cash_flow": 1170886816.0,
-  "investing_cash_flow": -41625950004.0,
-  "net_cash_change": -255731634.0
+  "debt_to_equity_pct": 151.4,
+  "current_ratio_pct": 65.9,
+  "quick_ratio_pct": 57.8,
+  "debt_dependence_pct": 50.5,
+  "interest_coverage": 0.0,
+  "operating_cash_flow": 2123482828.0,
+  "investing_cash_flow": -42657418867.0,
+  "net_cash_change": 3601454743.0
  }
 }

@@ -3,9 +3,9 @@
  "corp_name": "파로스아이바이오",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
+  "period": "2026 3분기",
   "revenue": null,
-  "ebit": -46.0,
+  "ebit": -66.0,
   "ebitda": null,
-  "net_income": -45.0,
-  "total_assets": 262.0,
-  "total_debt": 86.0,
-  "net_debt": 32.0,
+  "net_income": -74.0,
+  "total_assets": 236.0,
+  "total_debt": 91.0,
+  "net_debt": 45.0,
   "ebit_margin": null,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 170.1,
-  "current_ratio": 2833.4,
-  "quick_ratio": 2833.4,
-  "debt_dependency": 32.7,
-  "interest_coverage": -3.1,
-  "operating_cash_flow": -37.0,
-  "net_cash_change": -202.0
+  "debt_ratio": 247.6,
+  "current_ratio": 3181.1,
+  "quick_ratio": 3181.1,
+  "debt_dependency": 38.3,
+  "interest_coverage": -2.7,
+  "operating_cash_flow": -51.0,
+  "net_cash_change": -208.0
  },
  "metrics": {
-  "debt_to_equity_pct": 170.1,
-  "current_ratio_pct": 2833.4,
-  "quick_ratio_pct": 2833.4,
-  "debt_dependence_pct": 32.7,
-  "interest_coverage": -3.1,
-  "operating_cash_flow": -3661672879.0,
-  "investing_cash_flow": -16491962623.0,
-  "net_cash_change": -20244235502.0
+  "debt_to_equity_pct": 247.6,
+  "current_ratio_pct": 3181.1,
+  "quick_ratio_pct": 3181.1,
+  "debt_dependence_pct": 38.3,
+  "interest_coverage": -2.7,
+  "operating_cash_flow": -5144998227.0,
+  "investing_cash_flow": -15536582492.0,
+  "net_cash_change": -20823780719.0
  }
 }

@@ -3,9 +3,9 @@
  "corp_name": "한전산업",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 2321.0,
-  "ebit": 223.0,
+  "period": "2026 3분기",
+  "revenue": 3347.0,
+  "ebit": 271.0,
   "ebitda": null,
-  "net_income": 172.0,
-  "total_assets": 2330.0,
-  "total_debt": 77.0,
-  "net_debt": -176.0,
-  "ebit_margin": 9.6,
+  "net_income": 197.0,
+  "total_assets": 2282.0,
+  "total_debt": 76.0,
+  "net_debt": -195.0,
+  "ebit_margin": 8.1,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 117.0,
-  "current_ratio": 177.1,
-  "quick_ratio": 176.7,
+  "debt_ratio": 108.9,
+  "current_ratio": 175.9,
+  "quick_ratio": 175.5,
   "debt_dependency": 3.3,
-  "interest_coverage": 25.4,
-  "operating_cash_flow": 216.0,
-  "net_cash_change": 56.0
+  "interest_coverage": 17.5,
+  "operating_cash_flow": 351.0,
+  "net_cash_change": 76.0
  },
  "metrics": {
-  "debt_to_equity_pct": 117.0,
-  "current_ratio_pct": 177.1,
-  "quick_ratio_pct": 176.7,
+  "debt_to_equity_pct": 108.9,
+  "current_ratio_pct": 175.9,
+  "quick_ratio_pct": 175.5,
   "debt_dependence_pct": 3.3,
-  "interest_coverage": 25.4,
-  "operating_cash_flow": 21557578911.0,
-  "investing_cash_flow": -3624794197.0,
-  "net_cash_change": 5612319258.0
+  "interest_coverage": 17.5,
+  "operating_cash_flow": 35109206722.0,
+  "investing_cash_flow": -12084312958.0,
+  "net_cash_change": 7622043284.0
  }
 }

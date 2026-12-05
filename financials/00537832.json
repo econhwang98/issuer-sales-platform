@@ -3,9 +3,9 @@
  "corp_name": "푸른로보틱스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-18 13:01",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 103.0,
+  "period": "2026 3분기",
+  "revenue": 166.0,
   "ebit": -6.0,
   "ebitda": null,
-  "net_income": -10.0,
-  "total_assets": 472.0,
-  "total_debt": 45.0,
-  "net_debt": 4.0,
-  "ebit_margin": -5.7,
+  "net_income": -5.0,
+  "total_assets": 484.0,
+  "total_debt": 44.0,
+  "net_debt": 5.0,
+  "ebit_margin": -3.4,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 31.7,
-  "current_ratio": 239.2,
-  "quick_ratio": 167.1,
-  "debt_dependency": 9.5,
-  "interest_coverage": -0.4,
-  "operating_cash_flow": 22.0,
-  "net_cash_change": -12.0
+  "debt_ratio": 31.1,
+  "current_ratio": 251.7,
+  "quick_ratio": 169.1,
+  "debt_dependency": 9.1,
+  "interest_coverage": -0.6,
+  "operating_cash_flow": 16.0,
+  "net_cash_change": null
  },
  "metrics": {
-  "debt_to_equity_pct": 31.7,
-  "current_ratio_pct": 239.2,
-  "quick_ratio_pct": 167.1,
-  "debt_dependence_pct": 9.5,
-  "interest_coverage": -0.4,
-  "operating_cash_flow": 2247815894.0,
-  "investing_cash_flow": -3245100235.0,
-  "net_cash_change": -1205918194.0
+  "debt_to_equity_pct": 31.1,
+  "current_ratio_pct": 251.7,
+  "quick_ratio_pct": 169.1,
+  "debt_dependence_pct": 9.1,
+  "interest_coverage": -0.6,
+  "operating_cash_flow": 1572709459.0,
+  "investing_cash_flow": -2546816335.0,
+  "net_cash_change": 2931838370.0
  }
 }

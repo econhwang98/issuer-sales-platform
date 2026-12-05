@@ -3,9 +3,9 @@
  "corp_name": "오아",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 529.0,
-  "ebit": 9.0,
+  "period": "2026 3분기",
+  "revenue": 826.0,
+  "ebit": 10.0,
   "ebitda": null,
   "net_income": null,
-  "total_assets": 984.0,
-  "total_debt": 457.0,
-  "net_debt": 418.0,
-  "ebit_margin": 1.8,
+  "total_assets": 964.0,
+  "total_debt": 432.0,
+  "net_debt": 383.0,
+  "ebit_margin": 1.3,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 105.9,
-  "current_ratio": 163.0,
-  "quick_ratio": 58.5,
-  "debt_dependency": 46.4,
-  "interest_coverage": 2.2,
-  "operating_cash_flow": -94.0,
-  "net_cash_change": -53.0
+  "debt_ratio": 104.3,
+  "current_ratio": 166.2,
+  "quick_ratio": 71.9,
+  "debt_dependency": 44.8,
+  "interest_coverage": 1.4,
+  "operating_cash_flow": -56.0,
+  "net_cash_change": -41.0
  },
  "metrics": {
-  "debt_to_equity_pct": 105.9,
-  "current_ratio_pct": 163.0,
-  "quick_ratio_pct": 58.5,
-  "debt_dependence_pct": 46.4,
-  "interest_coverage": 2.2,
-  "operating_cash_flow": -9418982177.0,
-  "investing_cash_flow": -15667490535.0,
-  "net_cash_change": -5278529309.0
+  "debt_to_equity_pct": 104.3,
+  "current_ratio_pct": 166.2,
+  "quick_ratio_pct": 71.9,
+  "debt_dependence_pct": 44.8,
+  "interest_coverage": 1.4,
+  "operating_cash_flow": -5562860006.0,
+  "investing_cash_flow": -15586816956.0,
+  "net_cash_change": -4079610435.0
  }
 }

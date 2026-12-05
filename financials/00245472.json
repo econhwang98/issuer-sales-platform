@@ -3,9 +3,9 @@
  "corp_name": "티씨케이",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 1903.0,
-  "ebit": 554.0,
+  "period": "2026 3분기",
+  "revenue": 3004.0,
+  "ebit": 856.0,
   "ebitda": null,
-  "net_income": 488.0,
-  "total_assets": 6049.0,
+  "net_income": 718.0,
+  "total_assets": 6290.0,
   "total_debt": 9.0,
-  "net_debt": -310.0,
-  "ebit_margin": 29.1,
+  "net_debt": -452.0,
+  "ebit_margin": 28.5,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 9.7,
-  "current_ratio": 915.9,
-  "quick_ratio": 740.7,
-  "debt_dependency": 0.1,
-  "interest_coverage": 3177.3,
-  "operating_cash_flow": 198.0,
-  "net_cash_change": -99.0
+  "debt_ratio": 9.5,
+  "current_ratio": 945.5,
+  "quick_ratio": 774.4,
+  "debt_dependency": 0.2,
+  "interest_coverage": 3250.5,
+  "operating_cash_flow": 434.0,
+  "net_cash_change": 43.0
  },
  "metrics": {
-  "debt_to_equity_pct": 9.7,
-  "current_ratio_pct": 915.9,
-  "quick_ratio_pct": 740.7,
-  "debt_dependence_pct": 0.1,
-  "interest_coverage": 3177.3,
-  "operating_cash_flow": 19782170119.0,
-  "investing_cash_flow": -29925982784.0,
-  "net_cash_change": -9928383418.0
+  "debt_to_equity_pct": 9.5,
+  "current_ratio_pct": 945.5,
+  "quick_ratio_pct": 774.4,
+  "debt_dependence_pct": 0.2,
+  "interest_coverage": 3250.5,
+  "operating_cash_flow": 43366528214.0,
+  "investing_cash_flow": -37119487689.0,
+  "net_cash_change": 4288168338.0
  }
 }

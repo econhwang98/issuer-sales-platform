@@ -3,9 +3,9 @@
  "corp_name": "소마젠",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 1분기",
+ "latest_period": "2025(12)",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2023(12)",
@@ -71,35 +71,15 @@
    "net_cash_change": 0.0
   }
  ],
- "quarter": {
-  "period": "2026 1분기",
-  "revenue": 0.0,
-  "ebit": -0.0,
-  "ebitda": null,
-  "net_income": -0.0,
-  "total_assets": 0.0,
-  "total_debt": 0.0,
-  "net_debt": -0.0,
-  "ebit_margin": -5.6,
-  "ebitda_margin": null,
-  "ebitda_to_interest": null,
-  "net_debt_to_ebitda": null,
-  "debt_ratio": 101.9,
-  "current_ratio": 159.6,
-  "quick_ratio": 126.2,
-  "debt_dependency": 12.1,
-  "interest_coverage": -2.6,
-  "operating_cash_flow": 0.0,
-  "net_cash_change": 0.0
- },
+ "quarter": null,
  "metrics": {
-  "debt_to_equity_pct": 101.9,
-  "current_ratio_pct": 159.6,
-  "quick_ratio_pct": 126.2,
-  "debt_dependence_pct": 12.1,
-  "interest_coverage": -2.6,
-  "operating_cash_flow": 198632.0,
-  "investing_cash_flow": -141824.0,
-  "net_cash_change": 830873.0
+  "debt_to_equity_pct": 93.6,
+  "current_ratio_pct": 167.5,
+  "quick_ratio_pct": 132.5,
+  "debt_dependence_pct": 9.5,
+  "interest_coverage": -2.3,
+  "operating_cash_flow": 581522.0,
+  "investing_cash_flow": 1727063.0,
+  "net_cash_change": 2621212.0
  }
 }

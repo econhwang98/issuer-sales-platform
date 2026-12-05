@@ -3,9 +3,9 @@
  "corp_name": "차AI헬스케어",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 48.0,
-  "ebit": -35.0,
+  "period": "2026 3분기",
+  "revenue": 64.0,
+  "ebit": -51.0,
   "ebitda": null,
-  "net_income": 58.0,
-  "total_assets": 1217.0,
-  "total_debt": 407.0,
-  "net_debt": 299.0,
-  "ebit_margin": -72.3,
+  "net_income": -13.0,
+  "total_assets": 1183.0,
+  "total_debt": 420.0,
+  "net_debt": 315.0,
+  "ebit_margin": -80.9,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 50.2,
-  "current_ratio": 58.4,
-  "quick_ratio": 50.9,
-  "debt_dependency": 33.5,
+  "debt_ratio": 59.2,
+  "current_ratio": 54.0,
+  "quick_ratio": 48.1,
+  "debt_dependency": 35.5,
   "interest_coverage": -0.3,
-  "operating_cash_flow": -32.0,
-  "net_cash_change": -287.0
+  "operating_cash_flow": -52.0,
+  "net_cash_change": -290.0
  },
  "metrics": {
-  "debt_to_equity_pct": 50.2,
-  "current_ratio_pct": 58.4,
-  "quick_ratio_pct": 50.9,
-  "debt_dependence_pct": 33.5,
+  "debt_to_equity_pct": 59.2,
+  "current_ratio_pct": 54.0,
+  "quick_ratio_pct": 48.1,
+  "debt_dependence_pct": 35.5,
   "interest_coverage": -0.3,
-  "operating_cash_flow": -3243301461.0,
-  "investing_cash_flow": -40308500726.0,
-  "net_cash_change": -28705883333.0
+  "operating_cash_flow": -5159767863.0,
+  "investing_cash_flow": -38435072283.0,
+  "net_cash_change": -28997334730.0
  }
 }

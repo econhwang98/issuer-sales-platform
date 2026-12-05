@@ -3,9 +3,9 @@
  "corp_name": "고영",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 1615.0,
-  "ebit": 244.0,
+  "period": "2026 3분기",
+  "revenue": 2681.0,
+  "ebit": 438.0,
   "ebitda": null,
-  "net_income": 314.0,
-  "total_assets": 4570.0,
+  "net_income": 246.0,
+  "total_assets": 4503.0,
   "total_debt": null,
   "net_debt": null,
-  "ebit_margin": 15.1,
+  "ebit_margin": 16.3,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 26.2,
-  "current_ratio": 422.8,
-  "quick_ratio": 355.2,
+  "debt_ratio": 25.6,
+  "current_ratio": 429.9,
+  "quick_ratio": 353.1,
   "debt_dependency": null,
-  "interest_coverage": 69.7,
-  "operating_cash_flow": 177.0,
-  "net_cash_change": -73.0
+  "interest_coverage": 83.4,
+  "operating_cash_flow": 164.0,
+  "net_cash_change": 22.0
  },
  "metrics": {
-  "debt_to_equity_pct": 26.2,
-  "current_ratio_pct": 422.8,
-  "quick_ratio_pct": 355.2,
+  "debt_to_equity_pct": 25.6,
+  "current_ratio_pct": 429.9,
+  "quick_ratio_pct": 353.1,
   "debt_dependence_pct": null,
-  "interest_coverage": 69.7,
-  "operating_cash_flow": 17695354913.0,
-  "investing_cash_flow": -12357452247.0,
-  "net_cash_change": -7303704343.0
+  "interest_coverage": 83.4,
+  "operating_cash_flow": 16403056027.0,
+  "investing_cash_flow": 165055648.0,
+  "net_cash_change": 2182104611.0
  }
 }

@@ -3,9 +3,9 @@
  "corp_name": "슈프리마",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 715.0,
-  "ebit": 155.0,
+  "period": "2026 3분기",
+  "revenue": 1043.0,
+  "ebit": 212.0,
   "ebitda": null,
-  "net_income": 289.0,
-  "total_assets": 3237.0,
+  "net_income": 162.0,
+  "total_assets": 2989.0,
   "total_debt": 0.0,
-  "net_debt": -774.0,
-  "ebit_margin": 21.8,
+  "net_debt": -736.0,
+  "ebit_margin": 20.3,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 9.5,
-  "current_ratio": 782.8,
-  "quick_ratio": 648.0,
+  "debt_ratio": 7.5,
+  "current_ratio": 1059.5,
+  "quick_ratio": 835.2,
   "debt_dependency": 0.0,
-  "interest_coverage": 3.5,
-  "operating_cash_flow": 19.0,
-  "net_cash_change": 239.0
+  "interest_coverage": 1.3,
+  "operating_cash_flow": -35.0,
+  "net_cash_change": 266.0
  },
  "metrics": {
-  "debt_to_equity_pct": 9.5,
-  "current_ratio_pct": 782.8,
-  "quick_ratio_pct": 648.0,
+  "debt_to_equity_pct": 7.5,
+  "current_ratio_pct": 1059.5,
+  "quick_ratio_pct": 835.2,
   "debt_dependence_pct": 0.0,
-  "interest_coverage": 3.5,
-  "operating_cash_flow": 1915039821.0,
-  "investing_cash_flow": 27197715043.0,
-  "net_cash_change": 23915050346.0
+  "interest_coverage": 1.3,
+  "operating_cash_flow": -3492057920.0,
+  "investing_cash_flow": 39487635395.0,
+  "net_cash_change": 26562269846.0
  }
 }

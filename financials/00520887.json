@@ -3,9 +3,9 @@
  "corp_name": "비상교육",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 1568.0,
-  "ebit": 342.0,
+  "period": "2026 3분기",
+  "revenue": 2116.0,
+  "ebit": 285.0,
   "ebitda": null,
-  "net_income": 266.0,
-  "total_assets": 3994.0,
+  "net_income": 216.0,
+  "total_assets": 3936.0,
   "total_debt": 1145.0,
-  "net_debt": 715.0,
-  "ebit_margin": 21.8,
+  "net_debt": 582.0,
+  "ebit_margin": 13.5,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 78.6,
-  "current_ratio": 93.5,
-  "quick_ratio": 80.1,
-  "debt_dependency": 28.7,
-  "interest_coverage": 15.1,
-  "operating_cash_flow": 385.0,
-  "net_cash_change": null
+  "debt_ratio": 80.2,
+  "current_ratio": 96.0,
+  "quick_ratio": 81.7,
+  "debt_dependency": 29.1,
+  "interest_coverage": 8.5,
+  "operating_cash_flow": 428.0,
+  "net_cash_change": 125.0
  },
  "metrics": {
-  "debt_to_equity_pct": 78.6,
-  "current_ratio_pct": 93.5,
-  "quick_ratio_pct": 80.1,
-  "debt_dependence_pct": 28.7,
-  "interest_coverage": 15.1,
-  "operating_cash_flow": 38450734278.0,
-  "investing_cash_flow": -12643406304.0,
-  "net_cash_change": 18239999859.0
+  "debt_to_equity_pct": 80.2,
+  "current_ratio_pct": 96.0,
+  "quick_ratio_pct": 81.7,
+  "debt_dependence_pct": 29.1,
+  "interest_coverage": 8.5,
+  "operating_cash_flow": 42810168802.0,
+  "investing_cash_flow": -2772927224.0,
+  "net_cash_change": 12495415499.0
  }
 }

@@ -3,9 +3,9 @@
  "corp_name": "팬젠",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 77.0,
-  "ebit": 3.0,
+  "period": "2026 3분기",
+  "revenue": 117.0,
+  "ebit": 2.0,
   "ebitda": null,
-  "net_income": 7.0,
-  "total_assets": 333.0,
+  "net_income": 3.0,
+  "total_assets": 318.0,
   "total_debt": 0.0,
-  "net_debt": -30.0,
-  "ebit_margin": 3.4,
+  "net_debt": -31.0,
+  "ebit_margin": 1.6,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 8.2,
-  "current_ratio": 955.0,
-  "quick_ratio": 624.1,
+  "debt_ratio": 4.6,
+  "current_ratio": 1664.3,
+  "quick_ratio": 1077.2,
   "debt_dependency": 0.0,
-  "interest_coverage": 0.7,
-  "operating_cash_flow": 2.0,
-  "net_cash_change": -8.0
+  "interest_coverage": 0.3,
+  "operating_cash_flow": -7.0,
+  "net_cash_change": -7.0
  },
  "metrics": {
-  "debt_to_equity_pct": 8.2,
-  "current_ratio_pct": 955.0,
-  "quick_ratio_pct": 624.1,
+  "debt_to_equity_pct": 4.6,
+  "current_ratio_pct": 1664.3,
+  "quick_ratio_pct": 1077.2,
   "debt_dependence_pct": 0.0,
-  "interest_coverage": 0.7,
-  "operating_cash_flow": 214045916.0,
-  "investing_cash_flow": 98311822.0,
-  "net_cash_change": -750463598.0
+  "interest_coverage": 0.3,
+  "operating_cash_flow": -653084058.0,
+  "investing_cash_flow": 1034628110.0,
+  "net_cash_change": -681591525.0
  }
 }

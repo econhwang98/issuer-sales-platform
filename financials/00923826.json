@@ -3,9 +3,9 @@
  "corp_name": "일월지엠엘",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 21.0,
-  "ebit": -15.0,
+  "period": "2026 3분기",
+  "revenue": 61.0,
+  "ebit": -27.0,
   "ebitda": null,
-  "net_income": -9.0,
-  "total_assets": 423.0,
+  "net_income": -20.0,
+  "total_assets": 436.0,
   "total_debt": 3.0,
-  "net_debt": -40.0,
-  "ebit_margin": -68.9,
+  "net_debt": -88.0,
+  "ebit_margin": -43.9,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 14.0,
-  "current_ratio": 625.0,
-  "quick_ratio": 474.9,
-  "debt_dependency": 0.8,
-  "interest_coverage": -55.7,
-  "operating_cash_flow": -14.0,
-  "net_cash_change": 4.0
+  "debt_ratio": 15.6,
+  "current_ratio": 585.5,
+  "quick_ratio": 386.2,
+  "debt_dependency": 0.6,
+  "interest_coverage": -20.6,
+  "operating_cash_flow": -76.0,
+  "net_cash_change": 46.0
  },
  "metrics": {
-  "debt_to_equity_pct": 14.0,
-  "current_ratio_pct": 625.0,
-  "quick_ratio_pct": 474.9,
-  "debt_dependence_pct": 0.8,
-  "interest_coverage": -55.7,
-  "operating_cash_flow": -1442328989.0,
-  "investing_cash_flow": 6635716503.0,
-  "net_cash_change": 392154654.0
+  "debt_to_equity_pct": 15.6,
+  "current_ratio_pct": 585.5,
+  "quick_ratio_pct": 386.2,
+  "debt_dependence_pct": 0.6,
+  "interest_coverage": -20.6,
+  "operating_cash_flow": -7557437523.0,
+  "investing_cash_flow": 14015141000.0,
+  "net_cash_change": 4571090269.0
  }
 }

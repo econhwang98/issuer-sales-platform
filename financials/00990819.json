@@ -1,11 +1,11 @@
 {
  "corp_code": "00990819",
- "corp_name": "아티스트스튜디오",
+ "corp_name": "스튜디오쏠쏠",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-18 13:01",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 113.0,
-  "ebit": -8.0,
+  "period": "2026 3분기",
+  "revenue": 152.0,
+  "ebit": -13.0,
   "ebitda": null,
-  "net_income": -9.0,
-  "total_assets": 509.0,
-  "total_debt": 4.0,
-  "net_debt": -132.0,
-  "ebit_margin": -7.1,
+  "net_income": -14.0,
+  "total_assets": 535.0,
+  "total_debt": 3.0,
+  "net_debt": -26.0,
+  "ebit_margin": -8.4,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 4.6,
-  "current_ratio": 1350.4,
-  "quick_ratio": 1350.4,
-  "debt_dependency": 0.8,
-  "interest_coverage": -39.2,
-  "operating_cash_flow": 54.0,
-  "net_cash_change": 61.0
+  "debt_ratio": 2.6,
+  "current_ratio": 1638.6,
+  "quick_ratio": 1638.6,
+  "debt_dependency": 0.5,
+  "interest_coverage": -46.6,
+  "operating_cash_flow": -37.0,
+  "net_cash_change": -45.0
  },
  "metrics": {
-  "debt_to_equity_pct": 4.6,
-  "current_ratio_pct": 1350.4,
-  "quick_ratio_pct": 1350.4,
-  "debt_dependence_pct": 0.8,
-  "interest_coverage": -39.2,
-  "operating_cash_flow": 5399629776.0,
-  "investing_cash_flow": 973781641.0,
-  "net_cash_change": 6103232527.0
+  "debt_to_equity_pct": 2.6,
+  "current_ratio_pct": 1638.6,
+  "quick_ratio_pct": 1638.6,
+  "debt_dependence_pct": 0.5,
+  "interest_coverage": -46.6,
+  "operating_cash_flow": -3694292571.0,
+  "investing_cash_flow": -409215189.0,
+  "net_cash_change": -4510262020.0
  }
 }

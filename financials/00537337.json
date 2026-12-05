@@ -3,9 +3,9 @@
  "corp_name": "앤씨앤",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 1분기",
+ "latest_period": "2025(12)",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-26 13:42",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -113,35 +113,15 @@
    "net_cash_change": -149.0
   }
  ],
- "quarter": {
-  "period": "2026 1분기",
-  "revenue": 162.0,
-  "ebit": -4.0,
-  "ebitda": null,
-  "net_income": -14.0,
-  "total_assets": 588.0,
-  "total_debt": 132.0,
-  "net_debt": 116.0,
-  "ebit_margin": -2.2,
-  "ebitda_margin": null,
-  "ebitda_to_interest": null,
-  "net_debt_to_ebitda": null,
-  "debt_ratio": 56.0,
-  "current_ratio": 112.0,
-  "quick_ratio": 47.6,
-  "debt_dependency": 22.4,
-  "interest_coverage": -1.1,
-  "operating_cash_flow": -22.0,
-  "net_cash_change": -23.0
- },
+ "quarter": null,
  "metrics": {
-  "debt_to_equity_pct": 56.0,
-  "current_ratio_pct": 112.0,
-  "quick_ratio_pct": 47.6,
-  "debt_dependence_pct": 22.4,
-  "interest_coverage": -1.1,
-  "operating_cash_flow": -2203611559.0,
-  "investing_cash_flow": -51173100.0,
-  "net_cash_change": -2326187454.0
+  "debt_to_equity_pct": 55.1,
+  "current_ratio_pct": 113.1,
+  "quick_ratio_pct": 54.0,
+  "debt_dependence_pct": 21.8,
+  "interest_coverage": -1.8,
+  "operating_cash_flow": -18529777274.0,
+  "investing_cash_flow": 1768995593.0,
+  "net_cash_change": -14943826808.0
  }
 }

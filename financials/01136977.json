@@ -3,9 +3,9 @@
  "corp_name": "마녀공장",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 527.0,
-  "ebit": 86.0,
+  "period": "2026 3분기",
+  "revenue": 774.0,
+  "ebit": 89.0,
   "ebitda": null,
-  "net_income": 89.0,
-  "total_assets": 1343.0,
+  "net_income": 90.0,
+  "total_assets": 1241.0,
   "total_debt": 7.0,
-  "net_debt": -87.0,
-  "ebit_margin": 16.3,
+  "net_debt": -106.0,
+  "ebit_margin": 11.5,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 13.5,
-  "current_ratio": 921.2,
-  "quick_ratio": 798.3,
-  "debt_dependency": 0.5,
-  "interest_coverage": 45.1,
-  "operating_cash_flow": 125.0,
-  "net_cash_change": -293.0
+  "debt_ratio": 11.7,
+  "current_ratio": 1072.0,
+  "quick_ratio": 897.3,
+  "debt_dependency": 0.6,
+  "interest_coverage": 11.7,
+  "operating_cash_flow": 77.0,
+  "net_cash_change": -275.0
  },
  "metrics": {
-  "debt_to_equity_pct": 13.5,
-  "current_ratio_pct": 921.2,
-  "quick_ratio_pct": 798.3,
-  "debt_dependence_pct": 0.5,
-  "interest_coverage": 45.1,
-  "operating_cash_flow": 12517794135.0,
-  "investing_cash_flow": -30231290306.0,
-  "net_cash_change": -29320163986.0
+  "debt_to_equity_pct": 11.7,
+  "current_ratio_pct": 1072.0,
+  "quick_ratio_pct": 897.3,
+  "debt_dependence_pct": 0.6,
+  "interest_coverage": 11.7,
+  "operating_cash_flow": 7704325481.0,
+  "investing_cash_flow": -14784158207.0,
+  "net_cash_change": -27467731888.0
  }
 }

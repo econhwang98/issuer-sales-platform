@@ -3,9 +3,9 @@
  "corp_name": "HL D&I",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-28 13:32",
+ "fetched_at": "2026-12-05 13:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 8302.0,
-  "ebit": 455.0,
+  "period": "2026 3분기",
+  "revenue": 13019.0,
+  "ebit": 756.0,
   "ebitda": null,
-  "net_income": 171.0,
-  "total_assets": 20456.0,
-  "total_debt": 8026.0,
-  "net_debt": 6168.0,
-  "ebit_margin": 5.5,
+  "net_income": 275.0,
+  "total_assets": 20291.0,
+  "total_debt": 8252.0,
+  "net_debt": 6946.0,
+  "ebit_margin": 5.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 250.2,
-  "current_ratio": 130.9,
-  "quick_ratio": 107.9,
-  "debt_dependency": 39.2,
+  "debt_ratio": 242.0,
+  "current_ratio": 136.9,
+  "quick_ratio": 114.0,
+  "debt_dependency": 40.7,
   "interest_coverage": null,
-  "operating_cash_flow": 214.0,
-  "net_cash_change": 767.0
+  "operating_cash_flow": -342.0,
+  "net_cash_change": 225.0
  },
  "metrics": {
-  "debt_to_equity_pct": 250.2,
-  "current_ratio_pct": 130.9,
-  "quick_ratio_pct": 107.9,
-  "debt_dependence_pct": 39.2,
+  "debt_to_equity_pct": 242.0,
+  "current_ratio_pct": 136.9,
+  "quick_ratio_pct": 114.0,
+  "debt_dependence_pct": 40.7,
   "interest_coverage": null,
-  "operating_cash_flow": 21426270063.0,
-  "investing_cash_flow": 4072473467.0,
-  "net_cash_change": 76728698010.0
+  "operating_cash_flow": -34215023620.0,
+  "investing_cash_flow": -1386966319.0,
+  "net_cash_change": 22482807723.0
  }
 }
