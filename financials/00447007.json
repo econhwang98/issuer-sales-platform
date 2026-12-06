@@ -3,9 +3,9 @@
  "corp_name": "알리코제약",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-29 12:29",
+ "fetched_at": "2026-12-06 12:41",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 952.0,
-  "ebit": -63.0,
+  "period": "2026 3분기",
+  "revenue": 1483.0,
+  "ebit": -71.0,
   "ebitda": null,
-  "net_income": -13.0,
-  "total_assets": 1707.0,
-  "total_debt": 406.0,
-  "net_debt": 221.0,
-  "ebit_margin": -6.7,
+  "net_income": -25.0,
+  "total_assets": 1732.0,
+  "total_debt": 435.0,
+  "net_debt": 275.0,
+  "ebit_margin": -4.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 125.0,
+  "debt_ratio": 131.6,
   "current_ratio": 103.3,
-  "quick_ratio": 63.0,
-  "debt_dependency": 23.8,
-  "interest_coverage": -3.0,
-  "operating_cash_flow": 74.0,
-  "net_cash_change": -9.0
+  "quick_ratio": 65.3,
+  "debt_dependency": 25.1,
+  "interest_coverage": -2.3,
+  "operating_cash_flow": 61.0,
+  "net_cash_change": -33.0
  },
  "metrics": {
-  "debt_to_equity_pct": 125.0,
+  "debt_to_equity_pct": 131.6,
   "current_ratio_pct": 103.3,
-  "quick_ratio_pct": 63.0,
-  "debt_dependence_pct": 23.8,
-  "interest_coverage": -3.0,
-  "operating_cash_flow": 7400266361.0,
-  "investing_cash_flow": -4547907122.0,
-  "net_cash_change": -880753584.0
+  "quick_ratio_pct": 65.3,
+  "debt_dependence_pct": 25.1,
+  "interest_coverage": -2.3,
+  "operating_cash_flow": 6125310996.0,
+  "investing_cash_flow": -8186881224.0,
+  "net_cash_change": -3289003627.0
  }
 }

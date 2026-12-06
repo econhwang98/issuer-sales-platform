@@ -3,9 +3,9 @@
  "corp_name": "비덴트",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-18 13:01",
+ "fetched_at": "2026-12-06 12:41",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 60.0,
-  "ebit": -24.0,
+  "period": "2026 3분기",
+  "revenue": 83.0,
+  "ebit": -41.0,
   "ebitda": null,
-  "net_income": -428.0,
-  "total_assets": 6577.0,
+  "net_income": -573.0,
+  "total_assets": 6406.0,
   "total_debt": 126.0,
-  "net_debt": -135.0,
-  "ebit_margin": -40.7,
+  "net_debt": -87.0,
+  "ebit_margin": -49.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 9.3,
-  "current_ratio": 633.7,
-  "quick_ratio": 591.4,
-  "debt_dependency": 1.9,
-  "interest_coverage": -0.2,
-  "operating_cash_flow": -10.0,
-  "net_cash_change": -345.0
+  "debt_ratio": 9.1,
+  "current_ratio": 663.4,
+  "quick_ratio": 614.9,
+  "debt_dependency": 2.0,
+  "interest_coverage": -0.3,
+  "operating_cash_flow": -46.0,
+  "net_cash_change": -383.0
  },
  "metrics": {
-  "debt_to_equity_pct": 9.3,
-  "current_ratio_pct": 633.7,
-  "quick_ratio_pct": 591.4,
-  "debt_dependence_pct": 1.9,
-  "interest_coverage": -0.2,
-  "operating_cash_flow": -1017118029.0,
-  "investing_cash_flow": -32123468885.0,
-  "net_cash_change": -34532210358.0
+  "debt_to_equity_pct": 9.1,
+  "current_ratio_pct": 663.4,
+  "quick_ratio_pct": 614.9,
+  "debt_dependence_pct": 2.0,
+  "interest_coverage": -0.3,
+  "operating_cash_flow": -4580850834.0,
+  "investing_cash_flow": -32432559929.0,
+  "net_cash_change": -38321764332.0
  }
 }
