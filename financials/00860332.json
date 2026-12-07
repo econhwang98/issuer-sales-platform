@@ -3,9 +3,9 @@
  "corp_name": "메리츠금융지주",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-19 12:58",
+ "fetched_at": "2026-12-07 13:00",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
+  "period": "2026 3분기",
   "revenue": null,
-  "ebit": 18224.0,
-  "ebitda": 18742.0,
-  "net_income": 14716.0,
-  "total_assets": 1485480.0,
-  "total_debt": 524617.0,
-  "net_debt": 524617.0,
+  "ebit": 23423.0,
+  "ebitda": 24228.0,
+  "net_income": 19621.0,
+  "total_assets": 1464973.0,
+  "total_debt": 510392.0,
+  "net_debt": 510392.0,
   "ebit_margin": null,
   "ebitda_margin": null,
-  "ebitda_to_interest": 1.6,
-  "net_debt_to_ebitda": 28.0,
-  "debt_ratio": 1061.5,
+  "ebitda_to_interest": 1.3,
+  "net_debt_to_ebitda": 21.1,
+  "debt_ratio": 1062.7,
   "current_ratio": null,
   "quick_ratio": null,
-  "debt_dependency": 35.3,
-  "interest_coverage": 1.6,
-  "operating_cash_flow": 2964.0,
-  "net_cash_change": 5691.0
+  "debt_dependency": 34.8,
+  "interest_coverage": 1.3,
+  "operating_cash_flow": 10557.0,
+  "net_cash_change": -3651.0
  },
  "metrics": {
-  "debt_to_equity_pct": 1061.5,
+  "debt_to_equity_pct": 1062.7,
   "current_ratio_pct": null,
   "quick_ratio_pct": null,
-  "debt_dependence_pct": 35.3,
-  "interest_coverage": 1.6,
-  "operating_cash_flow": 296408640736.0,
-  "investing_cash_flow": -2082185782923.0,
-  "net_cash_change": 569075117143.0
+  "debt_dependence_pct": 34.8,
+  "interest_coverage": 1.3,
+  "operating_cash_flow": 1055689730997.0,
+  "investing_cash_flow": -2615325565601.0,
+  "net_cash_change": -365078323688.0
  }
 }

@@ -3,9 +3,9 @@
  "corp_name": "루멘스바이오스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-30 12:57",
+ "fetched_at": "2026-12-07 13:00",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 729.0,
-  "ebit": -9.0,
+  "period": "2026 3분기",
+  "revenue": 1103.0,
+  "ebit": -25.0,
   "ebitda": null,
-  "net_income": 15.0,
-  "total_assets": 1545.0,
+  "net_income": -78.0,
+  "total_assets": 1432.0,
   "total_debt": 1.0,
-  "net_debt": -625.0,
-  "ebit_margin": -1.2,
+  "net_debt": -619.0,
+  "ebit_margin": -2.3,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 40.8,
-  "current_ratio": 354.2,
-  "quick_ratio": 282.2,
+  "debt_ratio": 42.1,
+  "current_ratio": 356.3,
+  "quick_ratio": 283.4,
   "debt_dependency": 0.1,
-  "interest_coverage": -6.5,
-  "operating_cash_flow": 23.0,
-  "net_cash_change": 29.0
+  "interest_coverage": -12.8,
+  "operating_cash_flow": 57.0,
+  "net_cash_change": 23.0
  },
  "metrics": {
-  "debt_to_equity_pct": 40.8,
-  "current_ratio_pct": 354.2,
-  "quick_ratio_pct": 282.2,
+  "debt_to_equity_pct": 42.1,
+  "current_ratio_pct": 356.3,
+  "quick_ratio_pct": 283.4,
   "debt_dependence_pct": 0.1,
-  "interest_coverage": -6.5,
-  "operating_cash_flow": 2327230033.0,
-  "investing_cash_flow": -613226456.0,
-  "net_cash_change": 2873793762.0
+  "interest_coverage": -12.8,
+  "operating_cash_flow": 5708556929.0,
+  "investing_cash_flow": -732989254.0,
+  "net_cash_change": 2265711449.0
  }
 }

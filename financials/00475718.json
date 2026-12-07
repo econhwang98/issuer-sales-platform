@@ -3,9 +3,9 @@
  "corp_name": "이엠앤아이",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-07 13:00",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 61.0,
-  "ebit": -15.0,
+  "period": "2026 3분기",
+  "revenue": 76.0,
+  "ebit": -26.0,
   "ebitda": null,
-  "net_income": -18.0,
-  "total_assets": 131.0,
+  "net_income": -34.0,
+  "total_assets": 110.0,
   "total_debt": 15.0,
-  "net_debt": -7.0,
-  "ebit_margin": -25.1,
+  "net_debt": -8.0,
+  "ebit_margin": -34.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 57.7,
-  "current_ratio": 155.3,
-  "quick_ratio": 143.3,
-  "debt_dependency": 11.6,
-  "interest_coverage": -2.5,
-  "operating_cash_flow": -28.0,
-  "net_cash_change": -15.0
+  "debt_ratio": 65.1,
+  "current_ratio": 125.3,
+  "quick_ratio": 124.3,
+  "debt_dependency": 13.8,
+  "interest_coverage": -2.4,
+  "operating_cash_flow": -23.0,
+  "net_cash_change": -13.0
  },
  "metrics": {
-  "debt_to_equity_pct": 57.7,
-  "current_ratio_pct": 155.3,
-  "quick_ratio_pct": 143.3,
-  "debt_dependence_pct": 11.6,
-  "interest_coverage": -2.5,
-  "operating_cash_flow": -2759971676.0,
-  "investing_cash_flow": -179587313.0,
-  "net_cash_change": -1466705401.0
+  "debt_to_equity_pct": 65.1,
+  "current_ratio_pct": 125.3,
+  "quick_ratio_pct": 124.3,
+  "debt_dependence_pct": 13.8,
+  "interest_coverage": -2.4,
+  "operating_cash_flow": -2331144115.0,
+  "investing_cash_flow": -258807490.0,
+  "net_cash_change": -1334724395.0
  }
 }

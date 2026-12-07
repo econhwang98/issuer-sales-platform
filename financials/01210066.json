@@ -3,9 +3,9 @@
  "corp_name": "리파인",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-19 12:58",
+ "fetched_at": "2026-12-07 13:00",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 291.0,
-  "ebit": 104.0,
+  "period": "2026 3분기",
+  "revenue": 414.0,
+  "ebit": 132.0,
   "ebitda": null,
-  "net_income": 105.0,
-  "total_assets": 2397.0,
+  "net_income": 139.0,
+  "total_assets": 2433.0,
   "total_debt": 1.0,
-  "net_debt": -80.0,
-  "ebit_margin": 35.7,
+  "net_debt": -71.0,
+  "ebit_margin": 31.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 4.6,
-  "current_ratio": 2058.0,
-  "quick_ratio": 2058.0,
-  "debt_dependency": 0.1,
-  "interest_coverage": 71.7,
-  "operating_cash_flow": 83.0,
-  "net_cash_change": -22.0
+  "debt_ratio": 4.7,
+  "current_ratio": 2112.2,
+  "quick_ratio": 2112.2,
+  "debt_dependency": 0.0,
+  "interest_coverage": 96.2,
+  "operating_cash_flow": 124.0,
+  "net_cash_change": -31.0
  },
  "metrics": {
-  "debt_to_equity_pct": 4.6,
-  "current_ratio_pct": 2058.0,
-  "quick_ratio_pct": 2058.0,
-  "debt_dependence_pct": 0.1,
-  "interest_coverage": 71.7,
-  "operating_cash_flow": 8332324715.0,
-  "investing_cash_flow": -6014776811.0,
-  "net_cash_change": -2235848832.0
+  "debt_to_equity_pct": 4.7,
+  "current_ratio_pct": 2112.2,
+  "quick_ratio_pct": 2112.2,
+  "debt_dependence_pct": 0.0,
+  "interest_coverage": 96.2,
+  "operating_cash_flow": 12435475277.0,
+  "investing_cash_flow": -10970928925.0,
+  "net_cash_change": -3114288379.0
  }
 }

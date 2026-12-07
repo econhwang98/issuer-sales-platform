@@ -3,9 +3,9 @@
  "corp_name": "파이온엑스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-21 12:46",
+ "fetched_at": "2026-12-07 13:00",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,7 +114,7 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
+  "period": "2026 3분기",
   "revenue": 0.0,
   "ebit": -0.0,
   "ebitda": -0.0,
@@ -122,26 +122,26 @@
   "total_assets": 0.0,
   "total_debt": null,
   "net_debt": null,
-  "ebit_margin": -59.8,
-  "ebitda_margin": -48.2,
+  "ebit_margin": -66.9,
+  "ebitda_margin": -55.1,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 25.8,
-  "current_ratio": 96.0,
-  "quick_ratio": 93.3,
+  "debt_ratio": 45.2,
+  "current_ratio": 58.6,
+  "quick_ratio": 56.4,
   "debt_dependency": null,
-  "interest_coverage": -7.1,
+  "interest_coverage": -7.7,
   "operating_cash_flow": -0.0,
   "net_cash_change": -0.0
  },
  "metrics": {
-  "debt_to_equity_pct": 25.8,
-  "current_ratio_pct": 96.0,
-  "quick_ratio_pct": 93.3,
+  "debt_to_equity_pct": 45.2,
+  "current_ratio_pct": 58.6,
+  "quick_ratio_pct": 56.4,
   "debt_dependence_pct": null,
-  "interest_coverage": -7.1,
-  "operating_cash_flow": -928018.0,
+  "interest_coverage": -7.7,
+  "operating_cash_flow": -1043304.0,
   "investing_cash_flow": 209073.0,
-  "net_cash_change": -296535.0
+  "net_cash_change": -268292.0
  }
 }

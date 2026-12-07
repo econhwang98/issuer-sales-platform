@@ -3,9 +3,9 @@
  "corp_name": "미투온",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-18 13:01",
+ "fetched_at": "2026-12-07 13:00",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 479.0,
-  "ebit": 87.0,
+  "period": "2026 3분기",
+  "revenue": 699.0,
+  "ebit": 113.0,
   "ebitda": null,
-  "net_income": 76.0,
-  "total_assets": 2762.0,
+  "net_income": 122.0,
+  "total_assets": 2515.0,
   "total_debt": 20.0,
-  "net_debt": -208.0,
-  "ebit_margin": 18.1,
+  "net_debt": -137.0,
+  "ebit_margin": 16.1,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 6.6,
-  "current_ratio": 994.1,
-  "quick_ratio": 983.3,
-  "debt_dependency": 0.7,
-  "interest_coverage": 5.5,
-  "operating_cash_flow": 98.0,
-  "net_cash_change": -17.0
+  "debt_ratio": 11.0,
+  "current_ratio": 506.7,
+  "quick_ratio": 499.7,
+  "debt_dependency": 0.8,
+  "interest_coverage": 10.8,
+  "operating_cash_flow": 169.0,
+  "net_cash_change": -84.0
  },
  "metrics": {
-  "debt_to_equity_pct": 6.6,
-  "current_ratio_pct": 994.1,
-  "quick_ratio_pct": 983.3,
-  "debt_dependence_pct": 0.7,
-  "interest_coverage": 5.5,
-  "operating_cash_flow": 9754103109.0,
-  "investing_cash_flow": -297687787.0,
-  "net_cash_change": -1661621481.0
+  "debt_to_equity_pct": 11.0,
+  "current_ratio_pct": 506.7,
+  "quick_ratio_pct": 499.7,
+  "debt_dependence_pct": 0.8,
+  "interest_coverage": 10.8,
+  "operating_cash_flow": 16861875933.0,
+  "investing_cash_flow": -1691526843.0,
+  "net_cash_change": -8399880379.0
  }
 }

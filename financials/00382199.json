@@ -3,9 +3,9 @@
  "corp_name": "신한지주",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-30 12:57",
+ "fetched_at": "2026-12-07 13:00",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
+  "period": "2026 3분기",
   "revenue": null,
-  "ebit": 46307.0,
-  "ebitda": 52488.0,
-  "net_income": 34958.0,
-  "total_assets": 8408943.0,
-  "total_debt": 1521462.0,
-  "net_debt": 1521462.0,
+  "ebit": 65406.0,
+  "ebitda": 74570.0,
+  "net_income": 51056.0,
+  "total_assets": 8298952.0,
+  "total_debt": 1563173.0,
+  "net_debt": 1563173.0,
   "ebit_margin": null,
   "ebitda_margin": null,
   "ebitda_to_interest": 0.6,
-  "net_debt_to_ebitda": 29.0,
-  "debt_ratio": 1245.0,
+  "net_debt_to_ebitda": 21.0,
+  "debt_ratio": 1234.3,
   "current_ratio": null,
   "quick_ratio": null,
-  "debt_dependency": 18.1,
-  "interest_coverage": 0.6,
-  "operating_cash_flow": 145838.0,
-  "net_cash_change": 65814.0
+  "debt_dependency": 18.8,
+  "interest_coverage": 0.5,
+  "operating_cash_flow": 216094.0,
+  "net_cash_change": 167029.0
  },
  "metrics": {
-  "debt_to_equity_pct": 1245.0,
+  "debt_to_equity_pct": 1234.3,
   "current_ratio_pct": null,
   "quick_ratio_pct": null,
-  "debt_dependence_pct": 18.1,
-  "interest_coverage": 0.6,
-  "operating_cash_flow": 14583763000000.0,
-  "investing_cash_flow": -6350181000000.0,
-  "net_cash_change": 6581448000000.0
+  "debt_dependence_pct": 18.8,
+  "interest_coverage": 0.5,
+  "operating_cash_flow": 21609368000000.0,
+  "investing_cash_flow": -10520890000000.0,
+  "net_cash_change": 16702854000000.0
  }
 }

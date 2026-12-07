@@ -3,9 +3,9 @@
  "corp_name": "현대차증권",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-07 13:00",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
+  "period": "2026 3분기",
   "revenue": null,
-  "ebit": 514.0,
-  "ebitda": 643.0,
-  "net_income": 593.0,
-  "total_assets": 131505.0,
-  "total_debt": 79931.0,
-  "net_debt": 79931.0,
+  "ebit": 641.0,
+  "ebitda": 840.0,
+  "net_income": 747.0,
+  "total_assets": 121706.0,
+  "total_debt": 72005.0,
+  "net_debt": 72005.0,
   "ebit_margin": null,
   "ebitda_margin": null,
-  "ebitda_to_interest": 0.6,
-  "net_debt_to_ebitda": 124.3,
-  "debt_ratio": 794.2,
+  "ebitda_to_interest": 0.5,
+  "net_debt_to_ebitda": 85.7,
+  "debt_ratio": 721.1,
   "current_ratio": null,
   "quick_ratio": null,
-  "debt_dependency": 60.8,
+  "debt_dependency": 59.2,
   "interest_coverage": 0.4,
-  "operating_cash_flow": -8536.0,
-  "net_cash_change": 934.0
+  "operating_cash_flow": -1668.0,
+  "net_cash_change": null
  },
  "metrics": {
-  "debt_to_equity_pct": 794.2,
+  "debt_to_equity_pct": 721.1,
   "current_ratio_pct": null,
   "quick_ratio_pct": null,
-  "debt_dependence_pct": 60.8,
+  "debt_dependence_pct": 59.2,
   "interest_coverage": 0.4,
-  "operating_cash_flow": -853586000000.0,
-  "investing_cash_flow": 187584000000.0,
-  "net_cash_change": 93357000000.0
+  "operating_cash_flow": -166824000000.0,
+  "investing_cash_flow": 188523000000.0,
+  "net_cash_change": null
  }
 }

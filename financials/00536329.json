@@ -3,9 +3,9 @@
  "corp_name": "노블엠앤비",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 1분기",
+ "latest_period": "2025(12)",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-19 12:58",
+ "fetched_at": "2026-12-07 13:00",
  "annual": [
   {
    "period": "2021(12)",
@@ -113,35 +113,15 @@
    "net_cash_change": null
   }
  ],
- "quarter": {
-  "period": "2026 1분기",
-  "revenue": 7.0,
-  "ebit": -6.0,
-  "ebitda": null,
-  "net_income": -5.0,
-  "total_assets": 190.0,
-  "total_debt": 54.0,
-  "net_debt": 50.0,
-  "ebit_margin": -78.0,
-  "ebitda_margin": null,
-  "ebitda_to_interest": null,
-  "net_debt_to_ebitda": null,
-  "debt_ratio": 932.3,
-  "current_ratio": 10.8,
-  "quick_ratio": 9.9,
-  "debt_dependency": 28.7,
-  "interest_coverage": -38.8,
-  "operating_cash_flow": 0.0,
-  "net_cash_change": null
- },
+ "quarter": null,
  "metrics": {
-  "debt_to_equity_pct": 932.3,
-  "current_ratio_pct": 10.8,
-  "quick_ratio_pct": 9.9,
-  "debt_dependence_pct": 28.7,
-  "interest_coverage": -38.8,
-  "operating_cash_flow": 10398612.0,
-  "investing_cash_flow": 156724000.0,
+  "debt_to_equity_pct": 723.8,
+  "current_ratio_pct": 11.2,
+  "quick_ratio_pct": 9.8,
+  "debt_dependence_pct": 28.5,
+  "interest_coverage": -41.0,
+  "operating_cash_flow": -616675250.0,
+  "investing_cash_flow": 553717556.0,
   "net_cash_change": null
  }
 }
