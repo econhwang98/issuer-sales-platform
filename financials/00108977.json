@@ -3,9 +3,9 @@
  "corp_name": "대구백화점",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-30 12:57",
+ "fetched_at": "2026-12-09 16:28",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 243.0,
-  "ebit": -77.0,
+  "period": "2026 3분기",
+  "revenue": 367.0,
+  "ebit": -123.0,
   "ebitda": null,
-  "net_income": -157.0,
-  "total_assets": 4134.0,
-  "total_debt": 2617.0,
-  "net_debt": 2607.0,
-  "ebit_margin": -31.5,
+  "net_income": -248.0,
+  "total_assets": 4107.0,
+  "total_debt": 2662.0,
+  "net_debt": 2648.0,
+  "ebit_margin": -33.6,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 239.5,
-  "current_ratio": 7.9,
-  "quick_ratio": 3.3,
-  "debt_dependency": 63.3,
+  "debt_ratio": 252.0,
+  "current_ratio": 7.2,
+  "quick_ratio": 3.4,
+  "debt_dependency": 64.8,
   "interest_coverage": -0.9,
-  "operating_cash_flow": -101.0,
-  "net_cash_change": -20.0
+  "operating_cash_flow": -177.0,
+  "net_cash_change": -15.0
  },
  "metrics": {
-  "debt_to_equity_pct": 239.5,
-  "current_ratio_pct": 7.9,
-  "quick_ratio_pct": 3.3,
-  "debt_dependence_pct": 63.3,
+  "debt_to_equity_pct": 252.0,
+  "current_ratio_pct": 7.2,
+  "quick_ratio_pct": 3.4,
+  "debt_dependence_pct": 64.8,
   "interest_coverage": -0.9,
-  "operating_cash_flow": -10114573439.0,
-  "investing_cash_flow": 1585977373.0,
-  "net_cash_change": -2018036368.0
+  "operating_cash_flow": -17743423766.0,
+  "investing_cash_flow": 1580387433.0,
+  "net_cash_change": -1498978776.0
  }
 }

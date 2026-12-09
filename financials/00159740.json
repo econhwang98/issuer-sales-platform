@@ -3,9 +3,9 @@
  "corp_name": "KISCO홀딩스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-28 13:32",
+ "fetched_at": "2026-12-09 16:28",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 4763.0,
-  "ebit": -241.0,
+  "period": "2026 3분기",
+  "revenue": 6900.0,
+  "ebit": -383.0,
   "ebitda": null,
-  "net_income": -134.0,
-  "total_assets": 16189.0,
+  "net_income": -173.0,
+  "total_assets": 15797.0,
   "total_debt": 108.0,
-  "net_debt": -651.0,
-  "ebit_margin": -5.1,
+  "net_debt": -442.0,
+  "ebit_margin": -5.6,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 11.6,
-  "current_ratio": 1056.0,
-  "quick_ratio": 940.5,
+  "debt_ratio": 10.6,
+  "current_ratio": 1229.8,
+  "quick_ratio": 1049.4,
   "debt_dependency": 0.7,
-  "interest_coverage": -5.6,
-  "operating_cash_flow": -204.0,
-  "net_cash_change": 80.0
+  "interest_coverage": -5.8,
+  "operating_cash_flow": -592.0,
+  "net_cash_change": -129.0
  },
  "metrics": {
-  "debt_to_equity_pct": 11.6,
-  "current_ratio_pct": 1056.0,
-  "quick_ratio_pct": 940.5,
+  "debt_to_equity_pct": 10.6,
+  "current_ratio_pct": 1229.8,
+  "quick_ratio_pct": 1049.4,
   "debt_dependence_pct": 0.7,
-  "interest_coverage": -5.6,
-  "operating_cash_flow": -20417264584.0,
-  "investing_cash_flow": 61117539317.0,
-  "net_cash_change": 8033523063.0
+  "interest_coverage": -5.8,
+  "operating_cash_flow": -59170605427.0,
+  "investing_cash_flow": 99250078372.0,
+  "net_cash_change": -12889119441.0
  }
 }

@@ -3,9 +3,9 @@
  "corp_name": "한국철강",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-28 13:32",
+ "fetched_at": "2026-12-09 16:28",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 2855.0,
-  "ebit": -206.0,
+  "period": "2026 3분기",
+  "revenue": 4089.0,
+  "ebit": -276.0,
   "ebitda": null,
-  "net_income": -130.0,
-  "total_assets": 8501.0,
+  "net_income": -163.0,
+  "total_assets": 8193.0,
   "total_debt": null,
   "net_debt": null,
-  "ebit_margin": -7.2,
+  "ebit_margin": -6.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 14.8,
-  "current_ratio": 734.9,
-  "quick_ratio": 639.2,
+  "debt_ratio": 12.7,
+  "current_ratio": 946.2,
+  "quick_ratio": 779.5,
   "debt_dependency": null,
-  "interest_coverage": -27.9,
-  "operating_cash_flow": -127.0,
-  "net_cash_change": 21.0
+  "interest_coverage": -12.2,
+  "operating_cash_flow": -412.0,
+  "net_cash_change": -299.0
  },
  "metrics": {
-  "debt_to_equity_pct": 14.8,
-  "current_ratio_pct": 734.9,
-  "quick_ratio_pct": 639.2,
+  "debt_to_equity_pct": 12.7,
+  "current_ratio_pct": 946.2,
+  "quick_ratio_pct": 779.5,
   "debt_dependence_pct": null,
-  "interest_coverage": -27.9,
-  "operating_cash_flow": -12691130328.0,
-  "investing_cash_flow": 33381577917.0,
-  "net_cash_change": 2094760664.0
+  "interest_coverage": -12.2,
+  "operating_cash_flow": -41184988409.0,
+  "investing_cash_flow": 41375417479.0,
+  "net_cash_change": -29866771158.0
  }
 }

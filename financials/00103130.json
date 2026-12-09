@@ -3,9 +3,9 @@
  "corp_name": "MDS스피어",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-09-14 09:45",
+ "fetched_at": "2026-12-09 16:28",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 1470.0,
-  "ebit": 42.0,
+  "period": "2026 3분기",
+  "revenue": 2311.0,
+  "ebit": 67.0,
   "ebitda": null,
-  "net_income": 22.0,
-  "total_assets": 3044.0,
-  "total_debt": 413.0,
-  "net_debt": -174.0,
+  "net_income": -54.0,
+  "total_assets": 3087.0,
+  "total_debt": 475.0,
+  "net_debt": -95.0,
   "ebit_margin": 2.9,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 56.8,
-  "current_ratio": 141.5,
-  "quick_ratio": 118.0,
-  "debt_dependency": 13.6,
-  "interest_coverage": 0.7,
-  "operating_cash_flow": 65.0,
-  "net_cash_change": -268.0
+  "debt_ratio": 64.1,
+  "current_ratio": 135.3,
+  "quick_ratio": 109.7,
+  "debt_dependency": 15.4,
+  "interest_coverage": 0.9,
+  "operating_cash_flow": 27.0,
+  "net_cash_change": -285.0
  },
  "metrics": {
-  "debt_to_equity_pct": 56.8,
-  "current_ratio_pct": 141.5,
-  "quick_ratio_pct": 118.0,
-  "debt_dependence_pct": 13.6,
-  "interest_coverage": 0.7,
-  "operating_cash_flow": 6546284809.0,
-  "investing_cash_flow": -36472260563.0,
-  "net_cash_change": -26780744951.0
+  "debt_to_equity_pct": 64.1,
+  "current_ratio_pct": 135.3,
+  "quick_ratio_pct": 109.7,
+  "debt_dependence_pct": 15.4,
+  "interest_coverage": 0.9,
+  "operating_cash_flow": 2717644178.0,
+  "investing_cash_flow": -42591727228.0,
+  "net_cash_change": -28496155709.0
  }
 }

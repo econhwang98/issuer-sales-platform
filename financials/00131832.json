@@ -3,9 +3,9 @@
  "corp_name": "SK디스커버리",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-24 15:46",
+ "fetched_at": "2026-12-09 16:28",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 63448.0,
-  "ebit": 1594.0,
+  "period": "2026 3분기",
+  "revenue": 97863.0,
+  "ebit": 3303.0,
   "ebitda": null,
-  "net_income": 1537.0,
-  "total_assets": 193403.0,
-  "total_debt": 82377.0,
-  "net_debt": 62347.0,
-  "ebit_margin": 2.5,
+  "net_income": 4883.0,
+  "total_assets": 190014.0,
+  "total_debt": 80018.0,
+  "net_debt": 64773.0,
+  "ebit_margin": 3.4,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 135.0,
-  "current_ratio": 156.5,
-  "quick_ratio": 129.4,
-  "debt_dependency": 42.6,
+  "debt_ratio": 127.2,
+  "current_ratio": 167.8,
+  "quick_ratio": 135.2,
+  "debt_dependency": 42.1,
   "interest_coverage": 0.3,
-  "operating_cash_flow": 1513.0,
-  "net_cash_change": 6711.0
+  "operating_cash_flow": 1189.0,
+  "net_cash_change": 2236.0
  },
  "metrics": {
-  "debt_to_equity_pct": 135.0,
-  "current_ratio_pct": 156.5,
-  "quick_ratio_pct": 129.4,
-  "debt_dependence_pct": 42.6,
+  "debt_to_equity_pct": 127.2,
+  "current_ratio_pct": 167.8,
+  "quick_ratio_pct": 135.2,
+  "debt_dependence_pct": 42.1,
   "interest_coverage": 0.3,
-  "operating_cash_flow": 151287426950.0,
-  "investing_cash_flow": -1234818592998.0,
-  "net_cash_change": 671114712259.0
+  "operating_cash_flow": 118903615786.0,
+  "investing_cash_flow": -1174780522339.0,
+  "net_cash_change": 223606257913.0
  }
 }
