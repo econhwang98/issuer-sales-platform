@@ -3,9 +3,9 @@
  "corp_name": "STX그린로지스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-25 09:51",
+ "fetched_at": "2026-12-10 20:06",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 308.0,
-  "ebit": -15.0,
+  "period": "2026 3분기",
+  "revenue": 476.0,
+  "ebit": -18.0,
   "ebitda": null,
-  "net_income": 110.0,
-  "total_assets": 982.0,
-  "total_debt": 496.0,
-  "net_debt": 490.0,
-  "ebit_margin": -4.8,
+  "net_income": 90.0,
+  "total_assets": 810.0,
+  "total_debt": 401.0,
+  "net_debt": 399.0,
+  "ebit_margin": -3.7,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 156.8,
-  "current_ratio": 39.3,
-  "quick_ratio": 36.9,
-  "debt_dependency": 50.5,
+  "debt_ratio": 154.5,
+  "current_ratio": 35.0,
+  "quick_ratio": 32.5,
+  "debt_dependency": 49.5,
   "interest_coverage": -0.5,
-  "operating_cash_flow": 105.0,
-  "net_cash_change": -88.0
+  "operating_cash_flow": 182.0,
+  "net_cash_change": -94.0
  },
  "metrics": {
-  "debt_to_equity_pct": 156.8,
-  "current_ratio_pct": 39.3,
-  "quick_ratio_pct": 36.9,
-  "debt_dependence_pct": 50.5,
+  "debt_to_equity_pct": 154.5,
+  "current_ratio_pct": 35.0,
+  "quick_ratio_pct": 32.5,
+  "debt_dependence_pct": 49.5,
   "interest_coverage": -0.5,
-  "operating_cash_flow": 10534834784.0,
-  "investing_cash_flow": -7856253084.0,
-  "net_cash_change": -8810345254.0
+  "operating_cash_flow": 18197323192.0,
+  "investing_cash_flow": -10183464101.0,
+  "net_cash_change": -9433440471.0
  }
 }

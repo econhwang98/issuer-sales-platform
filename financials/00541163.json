@@ -3,9 +3,9 @@
  "corp_name": "이엠텍",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-28 11:01",
+ "fetched_at": "2026-12-10 20:06",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 890.0,
-  "ebit": -121.0,
+  "period": "2026 3분기",
+  "revenue": 1429.0,
+  "ebit": -152.0,
   "ebitda": null,
-  "net_income": -89.0,
-  "total_assets": 3255.0,
-  "total_debt": 983.0,
-  "net_debt": 723.0,
-  "ebit_margin": -13.6,
+  "net_income": -127.0,
+  "total_assets": 3047.0,
+  "total_debt": 928.0,
+  "net_debt": 760.0,
+  "ebit_margin": -10.6,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 82.5,
-  "current_ratio": 95.6,
-  "quick_ratio": 46.4,
-  "debt_dependency": 30.2,
-  "interest_coverage": -3.1,
+  "debt_ratio": 86.1,
+  "current_ratio": 91.5,
+  "quick_ratio": 50.6,
+  "debt_dependency": 30.4,
+  "interest_coverage": -2.7,
   "operating_cash_flow": null,
-  "net_cash_change": 194.0
+  "net_cash_change": 102.0
  },
  "metrics": {
-  "debt_to_equity_pct": 82.5,
-  "current_ratio_pct": 95.6,
-  "quick_ratio_pct": 46.4,
-  "debt_dependence_pct": 30.2,
-  "interest_coverage": -3.1,
+  "debt_to_equity_pct": 86.1,
+  "current_ratio_pct": 91.5,
+  "quick_ratio_pct": 50.6,
+  "debt_dependence_pct": 30.4,
+  "interest_coverage": -2.7,
   "operating_cash_flow": null,
   "investing_cash_flow": null,
-  "net_cash_change": 19413898718.0
+  "net_cash_change": 10200020805.0
  }
 }

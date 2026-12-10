@@ -3,9 +3,9 @@
  "corp_name": "코웨이",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-06 12:12",
+ "fetched_at": "2026-12-10 20:06",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 27719.0,
-  "ebit": 5041.0,
+  "period": "2026 3분기",
+  "revenue": 41981.0,
+  "ebit": 7650.0,
   "ebitda": null,
-  "net_income": 3603.0,
-  "total_assets": 77786.0,
-  "total_debt": 25713.0,
-  "net_debt": 24318.0,
+  "net_income": 4718.0,
+  "total_assets": 78577.0,
+  "total_debt": 28790.0,
+  "net_debt": 26625.0,
   "ebit_margin": 18.2,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 103.6,
-  "current_ratio": 98.3,
-  "quick_ratio": 84.0,
-  "debt_dependency": 33.1,
-  "interest_coverage": 9.2,
-  "operating_cash_flow": -547.0,
-  "net_cash_change": -472.0
+  "debt_ratio": 112.2,
+  "current_ratio": 110.8,
+  "quick_ratio": 94.5,
+  "debt_dependency": 36.6,
+  "interest_coverage": 10.2,
+  "operating_cash_flow": -2158.0,
+  "net_cash_change": 383.0
  },
  "metrics": {
-  "debt_to_equity_pct": 103.6,
-  "current_ratio_pct": 98.3,
-  "quick_ratio_pct": 84.0,
-  "debt_dependence_pct": 33.1,
-  "interest_coverage": 9.2,
-  "operating_cash_flow": -54678541282.0,
-  "investing_cash_flow": -106785997913.0,
-  "net_cash_change": -47199947742.0
+  "debt_to_equity_pct": 112.2,
+  "current_ratio_pct": 110.8,
+  "quick_ratio_pct": 94.5,
+  "debt_dependence_pct": 36.6,
+  "interest_coverage": 10.2,
+  "operating_cash_flow": -215773627823.0,
+  "investing_cash_flow": -158201785992.0,
+  "net_cash_change": 38263454996.0
  }
 }

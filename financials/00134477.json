@@ -3,9 +3,9 @@
  "corp_name": "SNT다이내믹스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-16 11:34",
+ "fetched_at": "2026-12-10 20:06",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 3762.0,
-  "ebit": 385.0,
+  "period": "2026 3분기",
+  "revenue": 5198.0,
+  "ebit": 445.0,
   "ebitda": null,
-  "net_income": 334.0,
-  "total_assets": 12233.0,
+  "net_income": 367.0,
+  "total_assets": 11680.0,
   "total_debt": 0.0,
-  "net_debt": -543.0,
-  "ebit_margin": 10.2,
+  "net_debt": -522.0,
+  "ebit_margin": 8.6,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 31.8,
-  "current_ratio": 370.9,
-  "quick_ratio": 278.4,
+  "debt_ratio": 27.0,
+  "current_ratio": 418.7,
+  "quick_ratio": 288.8,
   "debt_dependency": 0.0,
-  "interest_coverage": 16.6,
-  "operating_cash_flow": -116.0,
-  "net_cash_change": 90.0
+  "interest_coverage": 6.4,
+  "operating_cash_flow": -296.0,
+  "net_cash_change": 70.0
  },
  "metrics": {
-  "debt_to_equity_pct": 31.8,
-  "current_ratio_pct": 370.9,
-  "quick_ratio_pct": 278.4,
+  "debt_to_equity_pct": 27.0,
+  "current_ratio_pct": 418.7,
+  "quick_ratio_pct": 288.8,
   "debt_dependence_pct": 0.0,
-  "interest_coverage": 16.6,
-  "operating_cash_flow": -11632956046.0,
-  "investing_cash_flow": 40124818205.0,
-  "net_cash_change": 8963380759.0
+  "interest_coverage": 6.4,
+  "operating_cash_flow": -29621899029.0,
+  "investing_cash_flow": 66338010875.0,
+  "net_cash_change": 7025867216.0
  }
 }

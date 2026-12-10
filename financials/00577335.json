@@ -3,9 +3,9 @@
  "corp_name": "대성하이텍",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-24 15:46",
+ "fetched_at": "2026-12-10 20:06",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 407.0,
+  "period": "2026 3분기",
+  "revenue": 736.0,
   "ebit": -21.0,
   "ebitda": null,
-  "net_income": -140.0,
-  "total_assets": 2122.0,
-  "total_debt": 822.0,
-  "net_debt": 772.0,
-  "ebit_margin": -5.3,
+  "net_income": -224.0,
+  "total_assets": 2281.0,
+  "total_debt": 940.0,
+  "net_debt": 853.0,
+  "ebit_margin": -2.9,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 194.3,
-  "current_ratio": 106.9,
-  "quick_ratio": 41.7,
-  "debt_dependency": 38.8,
+  "debt_ratio": 257.1,
+  "current_ratio": 100.7,
+  "quick_ratio": 44.1,
+  "debt_dependency": 41.2,
   "interest_coverage": -0.1,
-  "operating_cash_flow": -2.0,
-  "net_cash_change": 10.0
+  "operating_cash_flow": -65.0,
+  "net_cash_change": null
  },
  "metrics": {
-  "debt_to_equity_pct": 194.3,
-  "current_ratio_pct": 106.9,
-  "quick_ratio_pct": 41.7,
-  "debt_dependence_pct": 38.8,
+  "debt_to_equity_pct": 257.1,
+  "current_ratio_pct": 100.7,
+  "quick_ratio_pct": 44.1,
+  "debt_dependence_pct": 41.2,
   "interest_coverage": -0.1,
-  "operating_cash_flow": -236854868.0,
-  "investing_cash_flow": -4816399639.0,
-  "net_cash_change": 1010031634.0
+  "operating_cash_flow": -6465837413.0,
+  "investing_cash_flow": -7078330842.0,
+  "net_cash_change": 26378240.0
  }
 }
