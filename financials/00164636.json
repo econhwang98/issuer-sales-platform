@@ -3,9 +3,9 @@
  "corp_name": "HDC",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-14 11:55",
+ "fetched_at": "2026-12-11 20:55",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 27771.0,
-  "ebit": 4087.0,
+  "period": "2026 3분기",
+  "revenue": 44877.0,
+  "ebit": 6887.0,
   "ebitda": null,
-  "net_income": 3639.0,
-  "total_assets": 127128.0,
-  "total_debt": 38977.0,
-  "net_debt": 27634.0,
-  "ebit_margin": 14.7,
+  "net_income": 5461.0,
+  "total_assets": 130149.0,
+  "total_debt": 40005.0,
+  "net_debt": 27867.0,
+  "ebit_margin": 15.3,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 120.5,
-  "current_ratio": 152.6,
-  "quick_ratio": 97.1,
+  "debt_ratio": 121.0,
+  "current_ratio": 173.6,
+  "quick_ratio": 112.2,
   "debt_dependency": 30.7,
-  "interest_coverage": 5.2,
-  "operating_cash_flow": 3910.0,
-  "net_cash_change": -1995.0
+  "interest_coverage": 5.9,
+  "operating_cash_flow": 5370.0,
+  "net_cash_change": -1147.0
  },
  "metrics": {
-  "debt_to_equity_pct": 120.5,
-  "current_ratio_pct": 152.6,
-  "quick_ratio_pct": 97.1,
+  "debt_to_equity_pct": 121.0,
+  "current_ratio_pct": 173.6,
+  "quick_ratio_pct": 112.2,
   "debt_dependence_pct": 30.7,
-  "interest_coverage": 5.2,
-  "operating_cash_flow": 390951473777.0,
-  "investing_cash_flow": -162121038083.0,
-  "net_cash_change": -199483892108.0
+  "interest_coverage": 5.9,
+  "operating_cash_flow": 537000497075.0,
+  "investing_cash_flow": -313562162518.0,
+  "net_cash_change": -114699257959.0
  }
 }
