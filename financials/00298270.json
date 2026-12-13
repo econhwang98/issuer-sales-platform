@@ -3,9 +3,9 @@
  "corp_name": "안랩",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-09 11:23",
+ "fetched_at": "2026-12-13 18:54",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 1304.0,
-  "ebit": 73.0,
+  "period": "2026 3분기",
+  "revenue": 2098.0,
+  "ebit": 182.0,
   "ebitda": null,
-  "net_income": 104.0,
-  "total_assets": 5146.0,
+  "net_income": 179.0,
+  "total_assets": 5119.0,
   "total_debt": 28.0,
-  "net_debt": -914.0,
-  "ebit_margin": 5.6,
+  "net_debt": -728.0,
+  "ebit_margin": 8.7,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 37.3,
-  "current_ratio": 299.4,
-  "quick_ratio": 286.4,
+  "debt_ratio": 34.0,
+  "current_ratio": 309.5,
+  "quick_ratio": 292.5,
   "debt_dependency": 0.5,
-  "interest_coverage": 4.1,
-  "operating_cash_flow": 349.0,
-  "net_cash_change": 271.0
+  "interest_coverage": 7.3,
+  "operating_cash_flow": 252.0,
+  "net_cash_change": 84.0
  },
  "metrics": {
-  "debt_to_equity_pct": 37.3,
-  "current_ratio_pct": 299.4,
-  "quick_ratio_pct": 286.4,
+  "debt_to_equity_pct": 34.0,
+  "current_ratio_pct": 309.5,
+  "quick_ratio_pct": 292.5,
   "debt_dependence_pct": 0.5,
-  "interest_coverage": 4.1,
-  "operating_cash_flow": 34946707740.0,
-  "investing_cash_flow": 3095701196.0,
-  "net_cash_change": 27060963357.0
+  "interest_coverage": 7.3,
+  "operating_cash_flow": 25179631739.0,
+  "investing_cash_flow": -3159339258.0,
+  "net_cash_change": 8387531370.0
  }
 }

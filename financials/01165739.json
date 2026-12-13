@@ -3,9 +3,9 @@
  "corp_name": "잉글우드랩",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-09 11:23",
+ "fetched_at": "2026-12-13 18:54",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,7 +114,7 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
+  "period": "2026 3분기",
   "revenue": 1.0,
   "ebit": 0.0,
   "ebitda": null,
@@ -122,26 +122,26 @@
   "total_assets": 2.0,
   "total_debt": 0.0,
   "net_debt": -0.0,
-  "ebit_margin": 14.1,
+  "ebit_margin": 13.2,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 31.2,
-  "current_ratio": 437.2,
-  "quick_ratio": 342.5,
-  "debt_dependency": 7.2,
-  "interest_coverage": 17.5,
+  "debt_ratio": 28.7,
+  "current_ratio": 465.2,
+  "quick_ratio": 355.2,
+  "debt_dependency": 7.8,
+  "interest_coverage": 3.6,
   "operating_cash_flow": 0.0,
   "net_cash_change": null
  },
  "metrics": {
-  "debt_to_equity_pct": 31.2,
-  "current_ratio_pct": 437.2,
-  "quick_ratio_pct": 342.5,
-  "debt_dependence_pct": 7.2,
-  "interest_coverage": 17.5,
-  "operating_cash_flow": 12454360.0,
-  "investing_cash_flow": -1305806.0,
+  "debt_to_equity_pct": 28.7,
+  "current_ratio_pct": 465.2,
+  "quick_ratio_pct": 355.2,
+  "debt_dependence_pct": 7.8,
+  "interest_coverage": 3.6,
+  "operating_cash_flow": 11589646.0,
+  "investing_cash_flow": -1538700.0,
   "net_cash_change": 6000352.0
  }
 }

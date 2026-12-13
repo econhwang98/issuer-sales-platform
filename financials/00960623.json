@@ -3,9 +3,9 @@
  "corp_name": "덕산넵코어스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-10-27 10:49",
+ "fetched_at": "2026-12-13 18:54",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 238.0,
+  "period": "2026 3분기",
+  "revenue": 344.0,
   "ebit": 8.0,
   "ebitda": null,
-  "net_income": 7.0,
-  "total_assets": 628.0,
-  "total_debt": 162.0,
-  "net_debt": 40.0,
-  "ebit_margin": 3.2,
+  "net_income": 9.0,
+  "total_assets": 1036.0,
+  "total_debt": 176.0,
+  "net_debt": -22.0,
+  "ebit_margin": 2.4,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 98.9,
-  "current_ratio": 155.3,
-  "quick_ratio": 94.2,
-  "debt_dependency": 25.8,
-  "interest_coverage": 8.1,
-  "operating_cash_flow": -41.0,
-  "net_cash_change": 38.0
+  "debt_ratio": 38.3,
+  "current_ratio": 325.8,
+  "quick_ratio": 257.6,
+  "debt_dependency": 17.0,
+  "interest_coverage": 4.4,
+  "operating_cash_flow": -83.0,
+  "net_cash_change": 114.0
  },
  "metrics": {
-  "debt_to_equity_pct": 98.9,
-  "current_ratio_pct": 155.3,
-  "quick_ratio_pct": 94.2,
-  "debt_dependence_pct": 25.8,
-  "interest_coverage": 8.1,
-  "operating_cash_flow": -4053641467.0,
-  "investing_cash_flow": -4857573197.0,
-  "net_cash_change": 3813093262.0
+  "debt_to_equity_pct": 38.3,
+  "current_ratio_pct": 325.8,
+  "quick_ratio_pct": 257.6,
+  "debt_dependence_pct": 17.0,
+  "interest_coverage": 4.4,
+  "operating_cash_flow": -8302285277.0,
+  "investing_cash_flow": -37453377202.0,
+  "net_cash_change": 11449825576.0
  }
 }

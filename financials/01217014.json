@@ -3,9 +3,9 @@
  "corp_name": "트윔",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-17 13:57",
+ "fetched_at": "2026-12-13 18:54",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 76.0,
-  "ebit": -29.0,
+  "period": "2026 3분기",
+  "revenue": 123.0,
+  "ebit": -37.0,
   "ebitda": null,
-  "net_income": 10.0,
-  "total_assets": 715.0,
+  "net_income": -15.0,
+  "total_assets": 673.0,
   "total_debt": 1.0,
-  "net_debt": -181.0,
-  "ebit_margin": -37.7,
+  "net_debt": -77.0,
+  "ebit_margin": -30.4,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 11.9,
-  "current_ratio": 583.4,
-  "quick_ratio": 510.0,
+  "debt_ratio": 10.0,
+  "current_ratio": 618.7,
+  "quick_ratio": 504.4,
   "debt_dependency": 0.2,
-  "interest_coverage": -3.0,
-  "operating_cash_flow": 47.0,
-  "net_cash_change": 144.0
+  "interest_coverage": -2.5,
+  "operating_cash_flow": -22.0,
+  "net_cash_change": 42.0
  },
  "metrics": {
-  "debt_to_equity_pct": 11.9,
-  "current_ratio_pct": 583.4,
-  "quick_ratio_pct": 510.0,
+  "debt_to_equity_pct": 10.0,
+  "current_ratio_pct": 618.7,
+  "quick_ratio_pct": 504.4,
   "debt_dependence_pct": 0.2,
-  "interest_coverage": -3.0,
-  "operating_cash_flow": 4656983262.0,
-  "investing_cash_flow": 9836659171.0,
-  "net_cash_change": 14390507675.0
+  "interest_coverage": -2.5,
+  "operating_cash_flow": -2223548451.0,
+  "investing_cash_flow": 6569592060.0,
+  "net_cash_change": 4224578538.0
  }
 }

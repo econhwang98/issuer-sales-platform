@@ -3,9 +3,9 @@
  "corp_name": "아시아경제",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-04 11:55",
+ "fetched_at": "2026-12-13 18:54",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 357.0,
-  "ebit": 22.0,
+  "period": "2026 3분기",
+  "revenue": 531.0,
+  "ebit": 33.0,
   "ebitda": null,
-  "net_income": 1.0,
-  "total_assets": 2961.0,
-  "total_debt": 11.0,
-  "net_debt": -314.0,
-  "ebit_margin": 6.1,
+  "net_income": 8.0,
+  "total_assets": 2946.0,
+  "total_debt": 10.0,
+  "net_debt": -349.0,
+  "ebit_margin": 6.2,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 209.3,
-  "current_ratio": 113.4,
-  "quick_ratio": 113.3,
+  "debt_ratio": 207.8,
+  "current_ratio": 158.4,
+  "quick_ratio": 158.4,
   "debt_dependency": 0.4,
-  "interest_coverage": 0.6,
-  "operating_cash_flow": 206.0,
-  "net_cash_change": 66.0
+  "interest_coverage": 0.7,
+  "operating_cash_flow": 239.0,
+  "net_cash_change": 101.0
  },
  "metrics": {
-  "debt_to_equity_pct": 209.3,
-  "current_ratio_pct": 113.4,
-  "quick_ratio_pct": 113.3,
+  "debt_to_equity_pct": 207.8,
+  "current_ratio_pct": 158.4,
+  "quick_ratio_pct": 158.4,
   "debt_dependence_pct": 0.4,
-  "interest_coverage": 0.6,
-  "operating_cash_flow": 20600239397.0,
-  "investing_cash_flow": 22474397860.0,
-  "net_cash_change": 6647627063.0
+  "interest_coverage": 0.7,
+  "operating_cash_flow": 23889487548.0,
+  "investing_cash_flow": 23039643622.0,
+  "net_cash_change": 10132543485.0
  }
 }

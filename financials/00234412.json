@@ -3,9 +3,9 @@
  "corp_name": "신세계인터내셔날",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-09 11:23",
+ "fetched_at": "2026-12-13 18:54",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 5872.0,
-  "ebit": 218.0,
+  "period": "2026 3분기",
+  "revenue": 8868.0,
+  "ebit": 269.0,
   "ebitda": null,
-  "net_income": 210.0,
-  "total_assets": 13354.0,
-  "total_debt": 1080.0,
-  "net_debt": 564.0,
-  "ebit_margin": 3.7,
+  "net_income": 345.0,
+  "total_assets": 13507.0,
+  "total_debt": 1377.0,
+  "net_debt": 1185.0,
+  "ebit_margin": 3.0,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
   "debt_ratio": 57.3,
-  "current_ratio": 159.5,
-  "quick_ratio": 59.5,
-  "debt_dependency": 8.1,
-  "interest_coverage": 1.2,
-  "operating_cash_flow": 296.0,
-  "net_cash_change": 124.0
+  "current_ratio": 153.8,
+  "quick_ratio": 48.6,
+  "debt_dependency": 10.2,
+  "interest_coverage": 0.9,
+  "operating_cash_flow": -42.0,
+  "net_cash_change": -182.0
  },
  "metrics": {
   "debt_to_equity_pct": 57.3,
-  "current_ratio_pct": 159.5,
-  "quick_ratio_pct": 59.5,
-  "debt_dependence_pct": 8.1,
-  "interest_coverage": 1.2,
-  "operating_cash_flow": 29574490748.0,
-  "investing_cash_flow": 77749045653.0,
-  "net_cash_change": 12370734632.0
+  "current_ratio_pct": 153.8,
+  "quick_ratio_pct": 48.6,
+  "debt_dependence_pct": 10.2,
+  "interest_coverage": 0.9,
+  "operating_cash_flow": -4181029505.0,
+  "investing_cash_flow": 62645079190.0,
+  "net_cash_change": -18219291256.0
  }
 }

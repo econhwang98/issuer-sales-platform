@@ -3,9 +3,9 @@
  "corp_name": "시스웍",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-27 10:49",
+ "fetched_at": "2026-12-13 18:54",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 61.0,
-  "ebit": 3.0,
+  "period": "2026 3분기",
+  "revenue": 93.0,
+  "ebit": 2.0,
   "ebitda": null,
-  "net_income": 12.0,
-  "total_assets": 221.0,
+  "net_income": 4.0,
+  "total_assets": 211.0,
   "total_debt": 270.0,
-  "net_debt": 260.0,
-  "ebit_margin": 5.2,
+  "net_debt": 255.0,
+  "ebit_margin": 2.4,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": -199.5,
-  "current_ratio": 26.4,
-  "quick_ratio": 13.3,
-  "debt_dependency": 122.3,
-  "interest_coverage": 2.1,
-  "operating_cash_flow": 1.0,
-  "net_cash_change": -21.0
+  "debt_ratio": -192.8,
+  "current_ratio": 25.1,
+  "quick_ratio": 13.2,
+  "debt_dependency": 127.8,
+  "interest_coverage": 0.8,
+  "operating_cash_flow": 7.0,
+  "net_cash_change": -16.0
  },
  "metrics": {
-  "debt_to_equity_pct": -199.5,
-  "current_ratio_pct": 26.4,
-  "quick_ratio_pct": 13.3,
-  "debt_dependence_pct": 122.3,
-  "interest_coverage": 2.1,
-  "operating_cash_flow": 125815348.0,
-  "investing_cash_flow": -1877385319.0,
-  "net_cash_change": -2062025057.0
+  "debt_to_equity_pct": -192.8,
+  "current_ratio_pct": 25.1,
+  "quick_ratio_pct": 13.2,
+  "debt_dependence_pct": 127.8,
+  "interest_coverage": 0.8,
+  "operating_cash_flow": 672100102.0,
+  "investing_cash_flow": -1878296298.0,
+  "net_cash_change": -1567562628.0
  }
 }

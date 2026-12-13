@@ -3,9 +3,9 @@
  "corp_name": "현대커머셜",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-09 11:23",
+ "fetched_at": "2026-12-13 18:54",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 7458.0,
-  "ebit": 697.0,
+  "period": "2026 3분기",
+  "revenue": 10034.0,
+  "ebit": 981.0,
   "ebitda": null,
-  "net_income": 1171.0,
-  "total_assets": 140074.0,
-  "total_debt": 229712.0,
-  "net_debt": 228260.0,
-  "ebit_margin": 9.3,
+  "net_income": 1608.0,
+  "total_assets": 141675.0,
+  "total_debt": 232377.0,
+  "net_debt": 230802.0,
+  "ebit_margin": 9.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 598.7,
+  "debt_ratio": 591.5,
   "current_ratio": null,
   "quick_ratio": null,
   "debt_dependency": 164.0,
   "interest_coverage": 0.3,
-  "operating_cash_flow": 2406.0,
-  "net_cash_change": 56.0
+  "operating_cash_flow": 915.0,
+  "net_cash_change": 179.0
  },
  "metrics": {
-  "debt_to_equity_pct": 598.7,
+  "debt_to_equity_pct": 591.5,
   "current_ratio_pct": null,
   "quick_ratio_pct": null,
   "debt_dependence_pct": 164.0,
   "interest_coverage": 0.3,
-  "operating_cash_flow": 240560441117.0,
-  "investing_cash_flow": -433779556717.0,
-  "net_cash_change": 5643572112.0
+  "operating_cash_flow": 91478153426.0,
+  "investing_cash_flow": -626698327167.0,
+  "net_cash_change": 17908267101.0
  }
 }
