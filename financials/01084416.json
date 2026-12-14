@@ -3,9 +3,9 @@
  "corp_name": "진스랩",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-18 13:01",
+ "fetched_at": "2026-12-14 19:30",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 106.0,
-  "ebit": 6.0,
+  "period": "2026 3분기",
+  "revenue": 164.0,
+  "ebit": 8.0,
   "ebitda": null,
-  "net_income": -10.0,
-  "total_assets": 179.0,
+  "net_income": -4.0,
+  "total_assets": 203.0,
   "total_debt": 137.0,
-  "net_debt": 133.0,
-  "ebit_margin": 6.0,
+  "net_debt": 137.0,
+  "ebit_margin": 4.7,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": -217.7,
-  "current_ratio": 37.9,
-  "quick_ratio": 26.8,
-  "debt_dependency": 76.2,
+  "debt_ratio": -238.5,
+  "current_ratio": 43.8,
+  "quick_ratio": 33.1,
+  "debt_dependency": 67.4,
   "interest_coverage": 0.4,
-  "operating_cash_flow": -28.0,
-  "net_cash_change": 0.0
+  "operating_cash_flow": -31.0,
+  "net_cash_change": -4.0
  },
  "metrics": {
-  "debt_to_equity_pct": -217.7,
-  "current_ratio_pct": 37.9,
-  "quick_ratio_pct": 26.8,
-  "debt_dependence_pct": 76.2,
+  "debt_to_equity_pct": -238.5,
+  "current_ratio_pct": 43.8,
+  "quick_ratio_pct": 33.1,
+  "debt_dependence_pct": 67.4,
   "interest_coverage": 0.4,
-  "operating_cash_flow": -2758319169.0,
+  "operating_cash_flow": -3085262991.0,
   "investing_cash_flow": -640413240.0,
-  "net_cash_change": 1012290.0
+  "net_cash_change": -373684184.0
  }
 }
