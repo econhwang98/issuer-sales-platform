@@ -3,9 +3,9 @@
  "corp_name": "아센디오",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-31 11:01",
+ "fetched_at": "2026-12-16 01:25",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 23.0,
-  "ebit": -9.0,
+  "period": "2026 3분기",
+  "revenue": 62.0,
+  "ebit": -21.0,
   "ebitda": null,
-  "net_income": -8.0,
-  "total_assets": 219.0,
+  "net_income": -21.0,
+  "total_assets": 341.0,
   "total_debt": 2.0,
-  "net_debt": -115.0,
-  "ebit_margin": -39.1,
+  "net_debt": -45.0,
+  "ebit_margin": -33.6,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 15.8,
-  "current_ratio": 562.2,
-  "quick_ratio": 508.2,
-  "debt_dependency": 0.7,
-  "interest_coverage": -2.4,
-  "operating_cash_flow": -26.0,
-  "net_cash_change": 115.0
+  "debt_ratio": 11.5,
+  "current_ratio": 402.5,
+  "quick_ratio": 364.5,
+  "debt_dependency": 0.5,
+  "interest_coverage": -5.4,
+  "operating_cash_flow": -51.0,
+  "net_cash_change": 45.0
  },
  "metrics": {
-  "debt_to_equity_pct": 15.8,
-  "current_ratio_pct": 562.2,
-  "quick_ratio_pct": 508.2,
-  "debt_dependence_pct": 0.7,
-  "interest_coverage": -2.4,
-  "operating_cash_flow": -2553643801.0,
-  "investing_cash_flow": 1063098953.0,
-  "net_cash_change": 11522323754.0
+  "debt_to_equity_pct": 11.5,
+  "current_ratio_pct": 402.5,
+  "quick_ratio_pct": 364.5,
+  "debt_dependence_pct": 0.5,
+  "interest_coverage": -5.4,
+  "operating_cash_flow": -5061768215.0,
+  "investing_cash_flow": -3304502825.0,
+  "net_cash_change": 4493790641.0
  }
 }
