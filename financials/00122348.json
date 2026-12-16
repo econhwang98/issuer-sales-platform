@@ -3,9 +3,9 @@
  "corp_name": "방림",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-13 12:09",
+ "fetched_at": "2026-12-16 19:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 625.0,
-  "ebit": -7.0,
+  "period": "2026 3분기",
+  "revenue": 940.0,
+  "ebit": 9.0,
   "ebitda": null,
-  "net_income": 54.0,
-  "total_assets": 2520.0,
+  "net_income": 108.0,
+  "total_assets": 2572.0,
   "total_debt": null,
   "net_debt": null,
-  "ebit_margin": -1.2,
+  "ebit_margin": 0.9,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 38.7,
-  "current_ratio": 212.3,
-  "quick_ratio": 143.5,
+  "debt_ratio": 37.1,
+  "current_ratio": 210.5,
+  "quick_ratio": 138.3,
   "debt_dependency": null,
-  "interest_coverage": -0.6,
-  "operating_cash_flow": -31.0,
-  "net_cash_change": 25.0
+  "interest_coverage": 0.5,
+  "operating_cash_flow": -36.0,
+  "net_cash_change": null
  },
  "metrics": {
-  "debt_to_equity_pct": 38.7,
-  "current_ratio_pct": 212.3,
-  "quick_ratio_pct": 143.5,
-  "debt_dependence_pct": 5.9,
-  "interest_coverage": -0.6,
-  "operating_cash_flow": -3098324729.0,
-  "investing_cash_flow": 11830491205.0,
-  "net_cash_change": 2516182255.0
+  "debt_to_equity_pct": 37.1,
+  "current_ratio_pct": 210.5,
+  "quick_ratio_pct": 138.3,
+  "debt_dependence_pct": 5.7,
+  "interest_coverage": 0.5,
+  "operating_cash_flow": -3633968222.0,
+  "investing_cash_flow": 11958363961.0,
+  "net_cash_change": -9283512233.0
  }
 }

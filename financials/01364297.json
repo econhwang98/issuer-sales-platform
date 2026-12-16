@@ -3,9 +3,9 @@
  "corp_name": "코퍼스코리아",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-27 10:49",
+ "fetched_at": "2026-12-16 19:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 180.0,
-  "ebit": -36.0,
+  "period": "2026 3분기",
+  "revenue": 200.0,
+  "ebit": -72.0,
   "ebitda": null,
-  "net_income": -5.0,
-  "total_assets": 621.0,
-  "total_debt": 222.0,
-  "net_debt": 162.0,
-  "ebit_margin": -19.9,
+  "net_income": -42.0,
+  "total_assets": 831.0,
+  "total_debt": 242.0,
+  "net_debt": 64.0,
+  "ebit_margin": -36.3,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 132.8,
+  "debt_ratio": 168.5,
   "current_ratio": 72.2,
-  "quick_ratio": 67.1,
-  "debt_dependency": 35.8,
-  "interest_coverage": -3.2,
-  "operating_cash_flow": 55.0,
-  "net_cash_change": -2.0
+  "quick_ratio": 68.7,
+  "debt_dependency": 29.1,
+  "interest_coverage": -2.2,
+  "operating_cash_flow": 90.0,
+  "net_cash_change": null
  },
  "metrics": {
-  "debt_to_equity_pct": 132.8,
+  "debt_to_equity_pct": 168.5,
   "current_ratio_pct": 72.2,
-  "quick_ratio_pct": 67.1,
-  "debt_dependence_pct": 35.8,
-  "interest_coverage": -3.2,
-  "operating_cash_flow": 5452438532.0,
-  "investing_cash_flow": -3729169866.0,
-  "net_cash_change": -163532143.0
+  "quick_ratio_pct": 68.7,
+  "debt_dependence_pct": 29.1,
+  "interest_coverage": -2.2,
+  "operating_cash_flow": 8954464267.0,
+  "investing_cash_flow": -17971853859.0,
+  "net_cash_change": -7042815441.0
  }
 }

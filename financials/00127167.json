@@ -3,9 +3,9 @@
  "corp_name": "삼영무역",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-27 10:49",
+ "fetched_at": "2026-12-16 19:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 2328.0,
-  "ebit": 135.0,
+  "period": "2026 3분기",
+  "revenue": 3541.0,
+  "ebit": 173.0,
   "ebitda": null,
-  "net_income": 429.0,
-  "total_assets": 8113.0,
-  "total_debt": 179.0,
-  "net_debt": -275.0,
-  "ebit_margin": 5.8,
+  "net_income": 575.0,
+  "total_assets": 8066.0,
+  "total_debt": 176.0,
+  "net_debt": -202.0,
+  "ebit_margin": 4.9,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 15.6,
-  "current_ratio": 569.6,
-  "quick_ratio": 519.1,
+  "debt_ratio": 15.0,
+  "current_ratio": 578.9,
+  "quick_ratio": 528.8,
   "debt_dependency": 2.2,
-  "interest_coverage": 9.2,
-  "operating_cash_flow": 28.0,
-  "net_cash_change": -18.0
+  "interest_coverage": 7.7,
+  "operating_cash_flow": 117.0,
+  "net_cash_change": -94.0
  },
  "metrics": {
-  "debt_to_equity_pct": 15.6,
-  "current_ratio_pct": 569.6,
-  "quick_ratio_pct": 519.1,
+  "debt_to_equity_pct": 15.0,
+  "current_ratio_pct": 578.9,
+  "quick_ratio_pct": 528.8,
   "debt_dependence_pct": 2.2,
-  "interest_coverage": 9.2,
-  "operating_cash_flow": 2808366690.0,
-  "investing_cash_flow": 14515424037.0,
-  "net_cash_change": -1757218004.0
+  "interest_coverage": 7.7,
+  "operating_cash_flow": 11656359438.0,
+  "investing_cash_flow": -1246188473.0,
+  "net_cash_change": -9359192548.0
  }
 }

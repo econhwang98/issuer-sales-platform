@@ -3,9 +3,9 @@
  "corp_name": "삼성공조",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-27 10:49",
+ "fetched_at": "2026-12-16 19:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 586.0,
-  "ebit": 41.0,
+  "period": "2026 3분기",
+  "revenue": 886.0,
+  "ebit": 53.0,
   "ebitda": null,
-  "net_income": 93.0,
-  "total_assets": 3474.0,
-  "total_debt": 5.0,
-  "net_debt": -68.0,
-  "ebit_margin": 7.0,
+  "net_income": 101.0,
+  "total_assets": 3430.0,
+  "total_debt": 4.0,
+  "net_debt": -105.0,
+  "ebit_margin": 6.0,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 14.4,
-  "current_ratio": 708.5,
-  "quick_ratio": 666.8,
+  "debt_ratio": 13.1,
+  "current_ratio": 788.3,
+  "quick_ratio": 747.5,
   "debt_dependency": 0.1,
-  "interest_coverage": 2.8,
-  "operating_cash_flow": 82.0,
-  "net_cash_change": null
+  "interest_coverage": 2.7,
+  "operating_cash_flow": 138.0,
+  "net_cash_change": 33.0
  },
  "metrics": {
-  "debt_to_equity_pct": 14.4,
-  "current_ratio_pct": 708.5,
-  "quick_ratio_pct": 666.8,
+  "debt_to_equity_pct": 13.1,
+  "current_ratio_pct": 788.3,
+  "quick_ratio_pct": 747.5,
   "debt_dependence_pct": 0.1,
-  "interest_coverage": 2.8,
-  "operating_cash_flow": 8244914312.0,
-  "investing_cash_flow": -7420835353.0,
-  "net_cash_change": 1677101340.0
+  "interest_coverage": 2.7,
+  "operating_cash_flow": 13839689544.0,
+  "investing_cash_flow": -8503876525.0,
+  "net_cash_change": 3302603817.0
  }
 }

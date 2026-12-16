@@ -3,9 +3,9 @@
  "corp_name": "칩스앤미디어",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-25 14:14",
+ "fetched_at": "2026-12-16 19:04",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 129.0,
-  "ebit": 13.0,
+  "period": "2026 3분기",
+  "revenue": 200.0,
+  "ebit": 30.0,
   "ebitda": null,
-  "net_income": 35.0,
-  "total_assets": 1061.0,
-  "total_debt": 127.0,
-  "net_debt": 8.0,
-  "ebit_margin": 10.2,
+  "net_income": 29.0,
+  "total_assets": 1040.0,
+  "total_debt": 124.0,
+  "net_debt": -61.0,
+  "ebit_margin": 14.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 23.1,
-  "current_ratio": 1241.9,
-  "quick_ratio": 1241.9,
+  "debt_ratio": 22.4,
+  "current_ratio": 1167.0,
+  "quick_ratio": 1167.0,
   "debt_dependency": 12.0,
-  "interest_coverage": 3.1,
-  "operating_cash_flow": 27.0,
-  "net_cash_change": 12.0
+  "interest_coverage": 5.3,
+  "operating_cash_flow": 61.0,
+  "net_cash_change": 84.0
  },
  "metrics": {
-  "debt_to_equity_pct": 23.1,
-  "current_ratio_pct": 1241.9,
-  "quick_ratio_pct": 1241.9,
+  "debt_to_equity_pct": 22.4,
+  "current_ratio_pct": 1167.0,
+  "quick_ratio_pct": 1167.0,
   "debt_dependence_pct": 12.0,
-  "interest_coverage": 3.1,
-  "operating_cash_flow": 2655698124.0,
-  "investing_cash_flow": 1205460902.0,
-  "net_cash_change": 1249682912.0
+  "interest_coverage": 5.3,
+  "operating_cash_flow": 6133220457.0,
+  "investing_cash_flow": 5929285311.0,
+  "net_cash_change": 8380096040.0
  }
 }
