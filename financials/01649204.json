@@ -3,9 +3,9 @@
  "corp_name": "달바글로벌",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-23 12:30",
+ "fetched_at": "2026-12-17 12:01",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 3581.0,
-  "ebit": 923.0,
+  "period": "2026 3분기",
+  "revenue": 5137.0,
+  "ebit": 1258.0,
   "ebitda": null,
-  "net_income": 744.0,
-  "total_assets": 3399.0,
+  "net_income": 892.0,
+  "total_assets": 3445.0,
   "total_debt": 12.0,
-  "net_debt": -915.0,
-  "ebit_margin": 25.8,
+  "net_debt": -1096.0,
+  "ebit_margin": 24.5,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 35.0,
-  "current_ratio": 392.4,
-  "quick_ratio": 321.9,
+  "debt_ratio": 27.9,
+  "current_ratio": 513.3,
+  "quick_ratio": 398.2,
   "debt_dependency": 0.3,
-  "interest_coverage": 27.2,
-  "operating_cash_flow": 813.0,
-  "net_cash_change": -104.0
+  "interest_coverage": 7.9,
+  "operating_cash_flow": 1000.0,
+  "net_cash_change": 151.0
  },
  "metrics": {
-  "debt_to_equity_pct": 35.0,
-  "current_ratio_pct": 392.4,
-  "quick_ratio_pct": 321.9,
+  "debt_to_equity_pct": 27.9,
+  "current_ratio_pct": 513.3,
+  "quick_ratio_pct": 398.2,
   "debt_dependence_pct": 0.3,
-  "interest_coverage": 27.2,
-  "operating_cash_flow": 81305175245.0,
-  "investing_cash_flow": -83704323637.0,
-  "net_cash_change": -10385414158.0
+  "interest_coverage": 7.9,
+  "operating_cash_flow": 100034194736.0,
+  "investing_cash_flow": -61410809023.0,
+  "net_cash_change": 15146775242.0
  }
 }

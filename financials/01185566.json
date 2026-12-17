@@ -3,9 +3,9 @@
  "corp_name": "휴엠앤씨",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-28 11:01",
+ "fetched_at": "2026-12-17 12:01",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 302.0,
-  "ebit": 21.0,
+  "period": "2026 3분기",
+  "revenue": 452.0,
+  "ebit": 31.0,
   "ebitda": null,
-  "net_income": 19.0,
-  "total_assets": 634.0,
-  "total_debt": 112.0,
-  "net_debt": 35.0,
+  "net_income": 20.0,
+  "total_assets": 605.0,
+  "total_debt": 115.0,
+  "net_debt": 31.0,
   "ebit_margin": 6.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 40.5,
-  "current_ratio": 166.5,
-  "quick_ratio": 104.0,
-  "debt_dependency": 17.7,
-  "interest_coverage": 9.8,
-  "operating_cash_flow": -13.0,
-  "net_cash_change": -60.0
+  "debt_ratio": 35.6,
+  "current_ratio": 181.9,
+  "quick_ratio": 113.8,
+  "debt_dependency": 19.0,
+  "interest_coverage": 7.2,
+  "operating_cash_flow": -5.0,
+  "net_cash_change": -53.0
  },
  "metrics": {
-  "debt_to_equity_pct": 40.5,
-  "current_ratio_pct": 166.5,
-  "quick_ratio_pct": 104.0,
-  "debt_dependence_pct": 17.7,
-  "interest_coverage": 9.8,
-  "operating_cash_flow": -1263406148.0,
-  "investing_cash_flow": -2678521861.0,
-  "net_cash_change": -6035445440.0
+  "debt_to_equity_pct": 35.6,
+  "current_ratio_pct": 181.9,
+  "quick_ratio_pct": 113.8,
+  "debt_dependence_pct": 19.0,
+  "interest_coverage": 7.2,
+  "operating_cash_flow": -535194588.0,
+  "investing_cash_flow": -1599231179.0,
+  "net_cash_change": -5298664140.0
  }
 }

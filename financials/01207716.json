@@ -3,9 +3,9 @@
  "corp_name": "앱코",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-24 15:46",
+ "fetched_at": "2026-12-17 12:01",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 372.0,
-  "ebit": 4.0,
+  "period": "2026 3분기",
+  "revenue": 528.0,
+  "ebit": 20.0,
   "ebitda": null,
-  "net_income": 20.0,
-  "total_assets": 970.0,
+  "net_income": 23.0,
+  "total_assets": 986.0,
   "total_debt": 357.0,
-  "net_debt": 296.0,
-  "ebit_margin": 1.0,
+  "net_debt": 244.0,
+  "ebit_margin": 3.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 72.5,
-  "current_ratio": 133.4,
-  "quick_ratio": 107.2,
-  "debt_dependency": 36.8,
-  "interest_coverage": 0.7,
-  "operating_cash_flow": -90.0,
-  "net_cash_change": -21.0
+  "debt_ratio": 74.4,
+  "current_ratio": 125.6,
+  "quick_ratio": 105.9,
+  "debt_dependency": 36.2,
+  "interest_coverage": 2.5,
+  "operating_cash_flow": 36.0,
+  "net_cash_change": 31.0
  },
  "metrics": {
-  "debt_to_equity_pct": 72.5,
-  "current_ratio_pct": 133.4,
-  "quick_ratio_pct": 107.2,
-  "debt_dependence_pct": 36.8,
-  "interest_coverage": 0.7,
-  "operating_cash_flow": -8996845867.0,
-  "investing_cash_flow": 14868618617.0,
-  "net_cash_change": -2093940396.0
+  "debt_to_equity_pct": 74.4,
+  "current_ratio_pct": 125.6,
+  "quick_ratio_pct": 105.9,
+  "debt_dependence_pct": 36.2,
+  "interest_coverage": 2.5,
+  "operating_cash_flow": 3581790472.0,
+  "investing_cash_flow": 8498748960.0,
+  "net_cash_change": 3119115711.0
  }
 }

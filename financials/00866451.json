@@ -3,9 +3,9 @@
  "corp_name": "워트",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-28 11:01",
+ "fetched_at": "2026-12-17 12:01",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 120.0,
-  "ebit": 30.0,
+  "period": "2026 3분기",
+  "revenue": 207.0,
+  "ebit": 56.0,
   "ebitda": null,
-  "net_income": 30.0,
-  "total_assets": 719.0,
+  "net_income": 53.0,
+  "total_assets": 711.0,
   "total_debt": 0.0,
-  "net_debt": -47.0,
-  "ebit_margin": 25.2,
+  "net_debt": -23.0,
+  "ebit_margin": 27.2,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 5.8,
-  "current_ratio": 1751.4,
-  "quick_ratio": 1630.3,
+  "debt_ratio": 6.1,
+  "current_ratio": 1641.0,
+  "quick_ratio": 1522.3,
   "debt_dependency": 0.0,
-  "interest_coverage": 2086.7,
-  "operating_cash_flow": 45.0,
-  "net_cash_change": 34.0
+  "interest_coverage": 2656.0,
+  "operating_cash_flow": 56.0,
+  "net_cash_change": 10.0
  },
  "metrics": {
-  "debt_to_equity_pct": 5.8,
-  "current_ratio_pct": 1751.4,
-  "quick_ratio_pct": 1630.3,
+  "debt_to_equity_pct": 6.1,
+  "current_ratio_pct": 1641.0,
+  "quick_ratio_pct": 1522.3,
   "debt_dependence_pct": 0.0,
-  "interest_coverage": 2086.7,
-  "operating_cash_flow": 4455709263.0,
-  "investing_cash_flow": 73145786.0,
-  "net_cash_change": 3431123062.0
+  "interest_coverage": 2656.0,
+  "operating_cash_flow": 5615220376.0,
+  "investing_cash_flow": -203679246.0,
+  "net_cash_change": 1047010416.0
  }
 }

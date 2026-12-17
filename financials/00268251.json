@@ -3,9 +3,9 @@
  "corp_name": "다산네트웍스",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-28 11:01",
+ "fetched_at": "2026-12-17 12:01",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 2795.0,
-  "ebit": 253.0,
+  "period": "2026 3분기",
+  "revenue": 4125.0,
+  "ebit": 336.0,
   "ebitda": null,
-  "net_income": 175.0,
-  "total_assets": 6660.0,
-  "total_debt": 1650.0,
-  "net_debt": 1077.0,
-  "ebit_margin": 9.0,
+  "net_income": 383.0,
+  "total_assets": 7095.0,
+  "total_debt": 1991.0,
+  "net_debt": 1002.0,
+  "ebit_margin": 8.1,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 81.8,
-  "current_ratio": 148.8,
-  "quick_ratio": 125.6,
-  "debt_dependency": 24.8,
+  "debt_ratio": 84.7,
+  "current_ratio": 162.6,
+  "quick_ratio": 136.1,
+  "debt_dependency": 28.1,
   "interest_coverage": 0.6,
-  "operating_cash_flow": 215.0,
-  "net_cash_change": -75.0
+  "operating_cash_flow": 181.0,
+  "net_cash_change": 341.0
  },
  "metrics": {
-  "debt_to_equity_pct": 81.8,
-  "current_ratio_pct": 148.8,
-  "quick_ratio_pct": 125.6,
-  "debt_dependence_pct": 24.8,
+  "debt_to_equity_pct": 84.7,
+  "current_ratio_pct": 162.6,
+  "quick_ratio_pct": 136.1,
+  "debt_dependence_pct": 28.1,
   "interest_coverage": 0.6,
-  "operating_cash_flow": 21494198322.0,
-  "investing_cash_flow": -42202641849.0,
-  "net_cash_change": -7520761162.0
+  "operating_cash_flow": 18119181353.0,
+  "investing_cash_flow": -27724876218.0,
+  "net_cash_change": 34097919869.0
  }
 }

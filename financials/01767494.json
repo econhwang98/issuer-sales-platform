@@ -3,9 +3,9 @@
  "corp_name": "에이치엠씨아이비제6호기업인수목적",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 1분기",
+ "latest_period": "2025(12)",
  "source": "OpenDART fnlttSinglAcntAll (OFS)",
- "fetched_at": "2026-11-01 10:53",
+ "fetched_at": "2026-12-17 12:01",
  "annual": [
   {
    "period": "2023(12)",
@@ -71,35 +71,15 @@
    "net_cash_change": -0.0
   }
  ],
- "quarter": {
-  "period": "2026 1분기",
-  "revenue": 0.0,
-  "ebit": -0.0,
-  "ebitda": null,
-  "net_income": 0.0,
-  "total_assets": 98.0,
-  "total_debt": 10.0,
-  "net_debt": -2.0,
-  "ebit_margin": null,
-  "ebitda_margin": null,
-  "ebitda_to_interest": null,
-  "net_debt_to_ebitda": null,
-  "debt_ratio": 11.4,
-  "current_ratio": 3698129.1,
-  "quick_ratio": 3698129.1,
-  "debt_dependency": 9.8,
-  "interest_coverage": -0.9,
-  "operating_cash_flow": -0.0,
-  "net_cash_change": -0.0
- },
+ "quarter": null,
  "metrics": {
-  "debt_to_equity_pct": 11.4,
-  "current_ratio_pct": 3698129.1,
-  "quick_ratio_pct": 3698129.1,
-  "debt_dependence_pct": 9.8,
-  "interest_coverage": -0.9,
-  "operating_cash_flow": -9136425.0,
-  "investing_cash_flow": 0.0,
-  "net_cash_change": -9136425.0
+  "debt_to_equity_pct": 11.2,
+  "current_ratio_pct": 3681827.8,
+  "quick_ratio_pct": 3681827.8,
+  "debt_dependence_pct": 9.7,
+  "interest_coverage": -0.7,
+  "operating_cash_flow": 217402736.0,
+  "investing_cash_flow": -227712389.0,
+  "net_cash_change": -10309653.0
  }
 }

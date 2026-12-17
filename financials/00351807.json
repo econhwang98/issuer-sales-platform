@@ -3,9 +3,9 @@
  "corp_name": "대원미디어",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-10-28 11:01",
+ "fetched_at": "2026-12-17 12:01",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 2270.0,
-  "ebit": 89.0,
+  "period": "2026 3분기",
+  "revenue": 3553.0,
+  "ebit": 170.0,
   "ebitda": null,
-  "net_income": 50.0,
-  "total_assets": 2705.0,
-  "total_debt": 737.0,
-  "net_debt": 461.0,
-  "ebit_margin": 3.9,
+  "net_income": 106.0,
+  "total_assets": 2831.0,
+  "total_debt": 759.0,
+  "net_debt": 444.0,
+  "ebit_margin": 4.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 94.7,
-  "current_ratio": 181.9,
-  "quick_ratio": 119.3,
-  "debt_dependency": 27.2,
-  "interest_coverage": 3.2,
+  "debt_ratio": 95.9,
+  "current_ratio": 179.5,
+  "quick_ratio": 120.6,
+  "debt_dependency": 26.8,
+  "interest_coverage": 4.4,
   "operating_cash_flow": null,
-  "net_cash_change": 117.0
+  "net_cash_change": 156.0
  },
  "metrics": {
-  "debt_to_equity_pct": 94.7,
-  "current_ratio_pct": 181.9,
-  "quick_ratio_pct": 119.3,
-  "debt_dependence_pct": 27.2,
-  "interest_coverage": 3.2,
+  "debt_to_equity_pct": 95.9,
+  "current_ratio_pct": 179.5,
+  "quick_ratio_pct": 120.6,
+  "debt_dependence_pct": 26.8,
+  "interest_coverage": 4.4,
   "operating_cash_flow": null,
   "investing_cash_flow": -17084475227.0,
-  "net_cash_change": 11672338633.0
+  "net_cash_change": 15609627508.0
  }
 }

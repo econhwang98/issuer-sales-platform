@@ -3,9 +3,9 @@
  "corp_name": "JYP Ent.",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-01 10:53",
+ "fetched_at": "2026-12-17 12:01",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 3691.0,
-  "ebit": 644.0,
-  "ebitda": 754.0,
-  "net_income": 536.0,
-  "total_assets": 8753.0,
+  "period": "2026 3분기",
+  "revenue": 6366.0,
+  "ebit": 1124.0,
+  "ebitda": 1290.0,
+  "net_income": 778.0,
+  "total_assets": 9129.0,
   "total_debt": null,
   "net_debt": null,
-  "ebit_margin": 17.4,
-  "ebitda_margin": 20.4,
-  "ebitda_to_interest": 22.9,
+  "ebit_margin": 17.7,
+  "ebitda_margin": 20.3,
+  "ebitda_to_interest": 9.4,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 34.0,
-  "current_ratio": 278.8,
-  "quick_ratio": 266.4,
+  "debt_ratio": 36.3,
+  "current_ratio": 269.3,
+  "quick_ratio": 259.5,
   "debt_dependency": null,
-  "interest_coverage": 19.5,
-  "operating_cash_flow": 296.0,
-  "net_cash_change": -235.0
+  "interest_coverage": 8.2,
+  "operating_cash_flow": 816.0,
+  "net_cash_change": 92.0
  },
  "metrics": {
-  "debt_to_equity_pct": 34.0,
-  "current_ratio_pct": 278.8,
-  "quick_ratio_pct": 266.4,
+  "debt_to_equity_pct": 36.3,
+  "current_ratio_pct": 269.3,
+  "quick_ratio_pct": 259.5,
   "debt_dependence_pct": null,
-  "interest_coverage": 19.5,
-  "operating_cash_flow": 29557328371.0,
-  "investing_cash_flow": -22779628424.0,
-  "net_cash_change": -23524967778.0
+  "interest_coverage": 8.2,
+  "operating_cash_flow": 81572520477.0,
+  "investing_cash_flow": -40578657325.0,
+  "net_cash_change": 9226926651.0
  }
 }
