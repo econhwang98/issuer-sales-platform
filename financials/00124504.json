@@ -3,9 +3,9 @@
  "corp_name": "포스코인터내셔널",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-14 11:55",
+ "fetched_at": "2026-12-18 10:57",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 180336.0,
-  "ebit": 7865.0,
+  "period": "2026 3분기",
+  "revenue": 270604.0,
+  "ebit": 11873.0,
   "ebitda": null,
-  "net_income": 5246.0,
-  "total_assets": 204800.0,
-  "total_debt": 70301.0,
-  "net_debt": 58078.0,
+  "net_income": 9264.0,
+  "total_assets": 191151.0,
+  "total_debt": 61971.0,
+  "net_debt": 51391.0,
   "ebit_margin": 4.4,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 155.8,
-  "current_ratio": 131.5,
-  "quick_ratio": 105.5,
-  "debt_dependency": 34.3,
-  "interest_coverage": 0.8,
-  "operating_cash_flow": 4692.0,
-  "net_cash_change": 929.0
+  "debt_ratio": 150.2,
+  "current_ratio": 122.9,
+  "quick_ratio": 95.5,
+  "debt_dependency": 32.4,
+  "interest_coverage": 0.7,
+  "operating_cash_flow": 10211.0,
+  "net_cash_change": -480.0
  },
  "metrics": {
-  "debt_to_equity_pct": 155.8,
-  "current_ratio_pct": 131.5,
-  "quick_ratio_pct": 105.5,
-  "debt_dependence_pct": 34.3,
-  "interest_coverage": 0.8,
-  "operating_cash_flow": 469204037000.0,
-  "investing_cash_flow": -498536032000.0,
-  "net_cash_change": 92902605000.0
+  "debt_to_equity_pct": 150.2,
+  "current_ratio_pct": 122.9,
+  "quick_ratio_pct": 95.5,
+  "debt_dependence_pct": 32.4,
+  "interest_coverage": 0.7,
+  "operating_cash_flow": 1021148892000.0,
+  "investing_cash_flow": -615113580000.0,
+  "net_cash_change": -48009482000.0
  }
 }
