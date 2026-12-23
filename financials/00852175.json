@@ -3,9 +3,9 @@
  "corp_name": "SK에너지",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-27 13:48",
+ "fetched_at": "2026-12-23 12:06",
  "annual": [
   {
    "period": "2023(12)",
@@ -72,34 +72,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 251892.0,
-  "ebit": 19344.0,
+  "period": "2026 3분기",
+  "revenue": 411168.0,
+  "ebit": 31402.0,
   "ebitda": null,
-  "net_income": 12456.0,
-  "total_assets": 186497.0,
-  "total_debt": 16764.0,
-  "net_debt": -8450.0,
-  "ebit_margin": 7.7,
+  "net_income": 22522.0,
+  "total_assets": 211667.0,
+  "total_debt": 15838.0,
+  "net_debt": -7292.0,
+  "ebit_margin": 7.6,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 217.3,
-  "current_ratio": 116.0,
-  "quick_ratio": 70.8,
-  "debt_dependency": 9.0,
+  "debt_ratio": 213.6,
+  "current_ratio": 120.3,
+  "quick_ratio": 74.5,
+  "debt_dependency": 7.5,
   "interest_coverage": 1.0,
-  "operating_cash_flow": 4673.0,
-  "net_cash_change": -2031.0
+  "operating_cash_flow": 4081.0,
+  "net_cash_change": -4114.0
  },
  "metrics": {
-  "debt_to_equity_pct": 217.3,
-  "current_ratio_pct": 116.0,
-  "quick_ratio_pct": 70.8,
-  "debt_dependence_pct": 9.0,
+  "debt_to_equity_pct": 213.6,
+  "current_ratio_pct": 120.3,
+  "quick_ratio_pct": 74.5,
+  "debt_dependence_pct": 7.5,
   "interest_coverage": 1.0,
-  "operating_cash_flow": 467266084000.0,
-  "investing_cash_flow": -162623781000.0,
-  "net_cash_change": -203106284000.0
+  "operating_cash_flow": 408148048000.0,
+  "investing_cash_flow": -224477881000.0,
+  "net_cash_change": -411387481000.0
  }
 }

@@ -3,9 +3,9 @@
  "corp_name": "HS효성",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-11-07 11:32",
+ "fetched_at": "2026-12-23 12:06",
  "annual": [
   {
    "period": "2024(12)",
@@ -51,34 +51,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 7979.0,
-  "ebit": 483.0,
+  "period": "2026 3분기",
+  "revenue": 12653.0,
+  "ebit": 864.0,
   "ebitda": null,
-  "net_income": 345.0,
-  "total_assets": 10734.0,
-  "total_debt": 1442.0,
-  "net_debt": 1000.0,
-  "ebit_margin": 6.1,
+  "net_income": 602.0,
+  "total_assets": 9862.0,
+  "total_debt": 1297.0,
+  "net_debt": 1113.0,
+  "ebit_margin": 6.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 83.4,
-  "current_ratio": 119.3,
-  "quick_ratio": 62.0,
-  "debt_dependency": 13.4,
+  "debt_ratio": 78.2,
+  "current_ratio": 130.8,
+  "quick_ratio": 74.4,
+  "debt_dependency": 13.2,
   "interest_coverage": 3.6,
-  "operating_cash_flow": 364.0,
-  "net_cash_change": 32.0
+  "operating_cash_flow": 213.0,
+  "net_cash_change": -226.0
  },
  "metrics": {
-  "debt_to_equity_pct": 83.4,
-  "current_ratio_pct": 119.3,
-  "quick_ratio_pct": 62.0,
-  "debt_dependence_pct": 13.4,
+  "debt_to_equity_pct": 78.2,
+  "current_ratio_pct": 130.8,
+  "quick_ratio_pct": 74.4,
+  "debt_dependence_pct": 13.2,
   "interest_coverage": 3.6,
-  "operating_cash_flow": 36421198037.0,
-  "investing_cash_flow": -8814826971.0,
-  "net_cash_change": 3183018255.0
+  "operating_cash_flow": 21254832025.0,
+  "investing_cash_flow": -10720904751.0,
+  "net_cash_change": -22556253522.0
  }
 }
