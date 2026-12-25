@@ -3,9 +3,9 @@
  "corp_name": "HD현대중공업",
  "schema_version": 4,
  "unit": "억원",
- "latest_period": "2026 반기",
+ "latest_period": "2026 3분기",
  "source": "OpenDART fnlttSinglAcntAll (CFS)",
- "fetched_at": "2026-09-15 10:11",
+ "fetched_at": "2026-12-25 11:54",
  "annual": [
   {
    "period": "2021(12)",
@@ -114,34 +114,34 @@
   }
  ],
  "quarter": {
-  "period": "2026 반기",
-  "revenue": 122485.0,
-  "ebit": 19453.0,
+  "period": "2026 3분기",
+  "revenue": 180020.0,
+  "ebit": 28445.0,
   "ebitda": null,
-  "net_income": 15960.0,
-  "total_assets": 293721.0,
-  "total_debt": 344.0,
-  "net_debt": -45165.0,
-  "ebit_margin": 15.9,
+  "net_income": 19502.0,
+  "total_assets": 279516.0,
+  "total_debt": 317.0,
+  "net_debt": -45948.0,
+  "ebit_margin": 15.8,
   "ebitda_margin": null,
   "ebitda_to_interest": null,
   "net_debt_to_ebitda": null,
-  "debt_ratio": 178.6,
-  "current_ratio": 103.9,
-  "quick_ratio": 92.2,
+  "debt_ratio": 173.5,
+  "current_ratio": 101.4,
+  "quick_ratio": 89.3,
   "debt_dependency": 0.1,
-  "interest_coverage": 0.8,
+  "interest_coverage": 2.0,
   "operating_cash_flow": null,
-  "net_cash_change": 26810.0
+  "net_cash_change": 27566.0
  },
  "metrics": {
-  "debt_to_equity_pct": 178.6,
-  "current_ratio_pct": 103.9,
-  "quick_ratio_pct": 92.2,
+  "debt_to_equity_pct": 173.5,
+  "current_ratio_pct": 101.4,
+  "quick_ratio_pct": 89.3,
   "debt_dependence_pct": 0.1,
-  "interest_coverage": 0.8,
+  "interest_coverage": 2.0,
   "operating_cash_flow": null,
   "investing_cash_flow": null,
-  "net_cash_change": 2680995538000.0
+  "net_cash_change": 2756594000000.0
  }
 }
